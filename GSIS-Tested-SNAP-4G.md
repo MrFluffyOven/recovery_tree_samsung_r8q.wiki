@@ -18,7 +18,7 @@ Android 13
 |22 Jun|LineageOS TD-based|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |21 Jun|LineageOS "Light"|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-light.4509315/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |21 Jun|BiancaProject|Fully Functional|[Telegram](https://t.me/shirayuki_plygrnd) / [Download](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|MrFluffyOven|Treble Setting Req|May 2023|Frequent|Unknown|Unknown|
-|17 June|LeOS 20 & T|Not Tested|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|-|-|June 2023|Unknown|Yes|No|
+|17 June|LeOS 20 & T|Not Tested|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|-|Unknown|June 2023|Unknown|Yes|No|
 |16 June|LeaOS|Not Tested|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|-|Unknown|June 2023|Unknown|Unknown|Yes|
 |27 May|BananaDroid|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
 |24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
