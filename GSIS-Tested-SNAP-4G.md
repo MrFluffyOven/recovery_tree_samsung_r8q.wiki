@@ -1,6 +1,6 @@
 Android 13		
 |Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|Still Supported|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|[GitHub](https://github.com/ahnet-69/treble_yaap)|Treble Setting Req|July 2023|Frequent|Yes|
 |07 July|crDroid|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| [GitHub](https://github.com/naz664/)|Treble Setting Req|June 2023|Frequent|Yes|
 |06 July|Google GSI|Not Tested|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|Unknown|June 2023|Frequent|Yes|
