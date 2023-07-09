@@ -1,6 +1,7 @@
 Test GSI's on the Galaxy S20FE Snapdragon
 
 Credits:
+
 **Nazim**
 AncientOS, crDroid, ArrowOS, SparkOS
 
