@@ -1,7 +1,7 @@
 Android 13		
 |Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|[GitHub](https://github.com/ahnet-69/treble_yaap)|Treble Setting|July 2023|Frequent|
+|08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|[GitHub](https://github.com/ahnet-69/treble_yaap)|Treble Setting Req|July 2023|Frequent|
 |07 July|crDroid|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| [GitHub](https://github.com/naz664/)|Treble Setting Req|June 2023|Frequent|
 |06 July|Google GSI|Not Tested|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|Unknown|June 2023|Frequent|
 |06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|[GitHub](https://github.com/TrebleDroid)|Treble Setting Req|June 2023|Frequent|
