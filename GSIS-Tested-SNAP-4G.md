@@ -1,4 +1,6 @@
-Testers are Welcome to Edit Their GSI testing Results in.
+**_Testers are Welcome to Edit Their GSI testing Results in._**
+
+**If your screen is suspiciously dim, setup your phone, wait for the PHH menu to appear and turn any misc setting on and back off, then turn your brightness on full**
 
 Android 13		
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
