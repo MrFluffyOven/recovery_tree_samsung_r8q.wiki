@@ -19,7 +19,7 @@ If calls arent working use samsung audio Policy
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
 |07 July|crDroid|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| MrFluffyOven|Treble Setting Req, Wifi wont connect during setup|June 2023|Frequent|Yes|Yes|
 |06 July|Google GSI|Fully Functional|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|MrFluffyOven|Unknown|Aug 2022|Frequent|Yes|No|
-|06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Unknown|
+|06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|No|
 |05 July|AlphaDroid|Fully Functional|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)|MrFluffyOven|Treble Setting Req, Bugged Fingerprint Scanner|June 2023|Slow|Yes|Yes|
 |05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |02 July|Superior OS|Not Working|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|MrFluffyOven|Wont Boot|July 2023|Frequent|Yes|Unknown|
