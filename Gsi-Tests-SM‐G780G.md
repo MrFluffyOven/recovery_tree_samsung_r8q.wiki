@@ -25,3 +25,15 @@ Android 13
 |24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|[GitHub](https://github.com/j7b3y/treble_pb)|Treble Setting Req|Feb 2023|Slow|
 |10 Feb|Cherish OS|Not Tested|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|[GitHub](https://github.com/ChonDoit/treble_cherishos_patches)|Unknown|Nov 2022|Unknown|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|[GitHub](https://github.com/universalx-devs/rice_treble)|Treble Setting Req|Jan 2023|Slow|
+
+Android 10 - 12
+|Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|07 July|AOSP 12|Not Tested|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|N/A|July 2023|Frequent|
+|06 July|AOSP 11|Not Tested|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|N/A|July 2023|Frequent|
+|20 June|/e/ OS q|[Not Tested](https://e.foundation/)|[Installation](https://doc.e.foundation/how-tos/install-GSI)|[GitLab](https://gitlab.e.foundation/e)|N/A|June 2023|Frequent|
+|18 June|LeOS (19.1)|Not Tested| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|[GitHub](https://github.com/LeOS-GSI/LeOS-S-patches)|N/A|June 2023|Unknown|
+|11 June|LineageOS 19.1|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified)|Treble Setting Req|June 2023|Frequent|
+|09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|-|N/A|Jun 2023|Frequent|
+|09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|-|N/A|Jun 2023|Unknown|
+|07 Feb|AOSP 10| Not Tested | [Download](https://ci.android.com/builds/branches/aosp-android10-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)| Unknown|Dec 2022|Slow|
