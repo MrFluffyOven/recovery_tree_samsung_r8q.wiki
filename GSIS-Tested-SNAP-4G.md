@@ -1,6 +1,16 @@
-**_Testers are Welcome to Edit Their GSI testing Results in._**
+**Testers are Welcome to Edit Their GSI testing Results in.**
 
 **If your screen is suspiciously dim, setup your phone, wait for the PHH menu to appear and turn any misc setting on and back off, then turn your brightness on full**
+
+**Main Treble Settings required:**
+
+Misc: Use System Wide BT HAL
+
+Samsung Features: Enable access to all cameras
+
+If calls arent working use samsung audio Policy
+
+
 
 Android 13		
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
