@@ -1,4 +1,4 @@
-Edit this Chart with your Results
+**Testers are Welcome to Edit Their GSI testing Results in.**
 
 
 Android 13		
