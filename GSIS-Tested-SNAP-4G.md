@@ -15,7 +15,7 @@ If calls arent working use samsung audio Policy
 **Android 13**		
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|09 July|Superior OS|Not Tested|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|-|Not Tested|July 2023|Exrra Frequent|Yes|Unknown|
+|09 July|Superior OS|Not Tested|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|-|Not Tested|July 2023|Extra Frequent|Yes|Unknown|
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
 |07 July|crDroid|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| MrFluffyOven|Treble Setting Req, Wifi wont connect during setup|June 2023|Frequent|Yes|Yes|
 |06 July|Google GSI|Fully Functional|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|MrFluffyOven|Unknown|Aug 2022|Frequent|Yes|Unknown|
