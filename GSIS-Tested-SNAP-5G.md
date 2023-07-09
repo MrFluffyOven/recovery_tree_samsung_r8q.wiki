@@ -1,4 +1,4 @@
-#Edit this Chart with your Results
+Edit this Chart with your Results
 
 
 Android 13		
