@@ -1,1 +1,3 @@
-Welcome to the recovery_tree_samsung_r8q wiki!
+Test GSI's on the Galaxy S20FE Snapdragon
+
+Credits (Imported Later Today)
