@@ -1,0 +1,39 @@
+Android 13		
+|Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|[GitHub](https://github.com/ahnet-69/treble_yaap)|Treble Setting Req|July 2023|Frequent|
+|07 July|crDroid|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| [GitHub](https://github.com/naz664/)|Treble Setting Req|June 2023|Frequent|
+|06 July|Google GSI|Not Tested|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|Unknown|June 2023|Frequent|
+|06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|[GitHub](https://github.com/TrebleDroid)|Treble Setting Req|June 2023|Frequent|
+|05 July|AlphaDroid|Fully Functional|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)| [GitHub](https://github.com/KoysX/treble_alpha_gsi)|Treble Setting Req|June 2023|Slow|
+|05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)| [GitHub](https://github.com/naz664/)|Treble Setting Req|June 2023|Frequent|
+|02 July|Superior OS|Not Working|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|[GitHub](https://github.com/ChonDoit/treble_superior_patches)|N/A|July 2023|Frequent|
+|02 July|Evolution X|Fully Functional|[Telegram](https://t.me/pixelexperiencegsi) / [Download](https://github.com/ponces/treble_build_evo/releases)|[GitHub](https://github.com/ponces/treble_build_evo)|Treble Setting Req|July 2023|Frequent|
+|01 July|Miku UI|Fully Functional|[Download](https://github.com/xiaoleGun/treble_build_miku/releases)|[GitHub](https://github.com/xiaoleGun/treble_build_miku)|Treble Setting Req|July 2023|Frequent|
+|26 June|Project Elixir|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-rom-project-elixir-3-5-android-13-0-aosp-official-13-01-2023.4541063/) / [Download](https://www.pling.com/p/1960767/) / [Telegram](https://t.me/universalgsi)|[GitHub](https://github.com/projectelixir-devices/device_phhgsi_generic/)|Treble Setting Req|June 2023|Medium|
+|22 Jun|LineageOS TD-based|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-20-td)|Treble Setting Req|June 2023|Frequent|
+|21 Jun|LineageOS "Light"|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-light.4509315/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified/tree/lineage-20-light)|Treble Setting Req|June 2023|Frequent|
+|21 Jun|BiancaProject|Fully Functional|[Telegram](https://t.me/shirayuki_plygrnd) / [Download](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[GitHub](https://github.com/BiancaProject)|Treble Setting Req|May 2023|Frequent|
+|17 June|LeOS 20 & T|Not Tested|[DL1](https://leos-cloud.de/s/JFrFgLgSSTEMtmL?path=%2FLeOS-A13) / [DL2](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|[GitHub]()|Treble Setting Req|June 2023|Unknown|
+|16 June|LeaOS|Not Tested|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[GitHub](https://github.com/Iceows/aosp_patches_leaos/tree/android-13)|Unknown|June 2023|Unknown|
+|25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|-|Treble Setting Req|March 2023|Slow|
+|13 May|LMODroid|Not Tested|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|[GitHub](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid)|Unknown|May 2023|Unknown|
+|10 May|LeafOS 2.0 BETA|Not Tested|[DL](https://dl.leafos.org/beta/leaf_gsi_arm64/) / [Telegram](https://t.me/leafos)|[GitHub](https://github.com/LeafOS-Project/)|Unknown|May 2023|Unknown|
+|03 May|Pixel Experience (Plus)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-unofficial-12-pixel-experience.4354695/) / [Download](https://github.com/ponces/treble_build_pe/releases/) / [Telegram](https://t.me/pixelexperiencegsi)|[GitHub](https://github.com/ponces/treble_build_pe/tree/thirteen)|Treble Setting Req|May 2023|Medium|
+|20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)| [GitHub](https://github.com/naz664/)|Treble Setting Req|Feb 2023|Slow|
+|18 Mar|VoltageOS|Not Tested|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |[GitHub](https://github.com/Soli666)|Unknown|Feb 2023|Unknown|
+|24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|[GitHub](https://github.com/j7b3y/treble_pb)|Treble Setting Req|Feb 2023|Slow|
+|10 Feb|Cherish OS|Not Tested|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|[GitHub](https://github.com/ChonDoit/treble_cherishos_patches)|Unknown|Nov 2022|Unknown|
+|20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|[GitHub](https://github.com/universalx-devs/rice_treble)|Treble Setting Req|Jan 2023|Slow|
+
+Android 10 - 12
+|Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|07 July|AOSP 12|Not Tested|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|N/A|July 2023|Frequent|
+|06 July|AOSP 11|Not Tested|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|N/A|July 2023|Frequent|
+|20 June|/e/ OS q|Not Tested|[e Foundation](https://e.foundation/)|[Installation](https://doc.e.foundation/how-tos/install-GSI)|N/A|June 2023|Frequent|
+|18 June|LeOS (19.1)|Not Tested| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|[GitHub](https://github.com/LeOS-GSI/LeOS-S-patches)|N/A|June 2023|Unknown|
+|11 June|LineageOS 19.1|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|[GitHub](https://github.com/AndyCGYan/lineage_build_unified)|Treble Setting Req|June 2023|Frequent|
+|09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|-|N/A|Jun 2023|Frequent|
+|09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|-|N/A|Jun 2023|Unknown|
+|07 Feb|AOSP 10| Not Tested | [Download](https://ci.android.com/builds/branches/aosp-android10-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)| Unknown|Dec 2022|Slow|
