@@ -17,7 +17,7 @@ If calls arent working use samsung audio Policy
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |08 July|YAAP|Add Data|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|-|Add Data|July 2023|Frequent|Yes|Yes|
 |07 July|crDroid|Add Data|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)|-|Add Data|June 2023|Frequent|Yes|Yes|
-|06 July|Google GSI|-|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|-|Add Data|June 2023|Frequent|Yes|Unknown|
+|06 July|Google GSI|Add Data|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|-|Add Data|June 2023|Frequent|Yes|Unknown|
 |06 July|AOSP|Add Data|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|-|Add Data|June 2023|Frequent|Yes|Unknown|
 |05 July|AlphaDroid|Add Data|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)|-|Add Data|June 2023|Slow|Yes|Yes|
 |05 July|ArrowOS|Add Data|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|-|Add Data|June 2023|Frequent|Yes|Yes|
