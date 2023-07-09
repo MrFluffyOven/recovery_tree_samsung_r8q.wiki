@@ -12,7 +12,7 @@ If calls arent working use samsung audio Policy
 
 
 
-Android 13		
+**Android 13**		
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
@@ -46,7 +46,7 @@ Android 13
 
 **Below Section will be Edited soon.**
 
-Android 10 - 12
+**Android 10 - 12**
 |Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |07 July|AOSP 12|Not Tested|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|[Android](https://android.googlesource.com/platform/manifest) / [Build](https://source.android.com/docs/setup/start/initializing)|N/A|July 2023|Frequent|
