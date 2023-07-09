@@ -34,6 +34,8 @@ Android 13
 |10 Feb|Cherish OS|Not Tested|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|-|Unknown|Nov 2022|Unknown|Unknown|Unknown|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Treble Setting Req|Jan 2023|Slow|Unknown|Yes|
 
+**Below Section will be Edited soon.**
+
 Android 10 - 12
 |Updated|Image|Working?|Links|Sources|Bugs|Security|Updated Frequently?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
