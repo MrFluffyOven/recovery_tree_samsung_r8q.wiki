@@ -47,7 +47,6 @@ If calls arent working use samsung audio Policy
 |20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Naz is busy, Update Confirmed|Yes|
 |18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|No|
 |24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
-|24 Feb|FluidOS|-|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|-|-|Feb 2023|Slow|Unknown|Yes|
 |10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Treble Setting Req|Jan 2023|Slow|Unknown|Yes|
 |15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Bluetooth Audio not supported(No Treble Menu)|Aug 2023|Quaterly|Yes|Yes|
@@ -63,4 +62,5 @@ If calls arent working use samsung audio Policy
 |11 June|LineageOS 19.1|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Frequent|Yes|Unknown|
 |09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Unknown|Unknown|Yes|
+|24 Feb|FluidOS|-|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |07 Feb|AOSP 10|Not Working| [Download](https://ci.android.com/builds/branches/aosp-android10-gsi/grid?)|MrFluffyOven|Kernel Panic|Dec 2022|Slow|Unknown|No|
