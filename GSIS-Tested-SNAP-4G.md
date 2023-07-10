@@ -10,6 +10,9 @@ Samsung Features: Enable access to all cameras
 
 If calls arent working use samsung audio Policy
 
+**Android 14**
+|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 **Android 13**		
