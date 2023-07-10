@@ -13,7 +13,7 @@ If calls arent working use samsung audio Policy
 **Android 14**
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-
+|-|Android 14 Beta 3|Partially|-|MrFluffyOven|Bluetooth unsupported, no PHH Treble Menu|June 2023|Test Version|Optional|
 
 **Android 13**		
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
