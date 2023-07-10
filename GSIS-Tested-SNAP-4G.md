@@ -40,7 +40,7 @@ If calls arent working use samsung audio Policy
 |03 May|Pixel Experience (Plus)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-unofficial-12-pixel-experience.4354695/) / [Download](https://github.com/ponces/treble_build_pe/releases/) / [Telegram](https://t.me/pixelexperiencegsi)|MrFluffyOven|Treble Setting Req|May 2023|Medium|Unknown|Yes|
 |25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|MrFluffyOven|Treble Setting Req|March 2023|Slow|Unknown|Unknown|
 |20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Naz is busy, Update Confirmed|Yes|
-|18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Treble Setting Required|Feb 2023|Slow|Unknown|No|
+|18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|No|
 |24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Treble Setting Req|Jan 2023|Slow|Unknown|Yes|
