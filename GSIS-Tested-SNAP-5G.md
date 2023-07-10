@@ -54,5 +54,5 @@ If calls arent working use samsung audio Policy
 |18 June|LeOS (19.1)|Add Data| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|-|Add Data|June 2023|Frequent|Yes|No, Not Flashable|
 |11 June|LineageOS 19.1|Add Data|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|-|Add Data|June 2023|Frequent|Yes|Yes|
 |09 Jun|LineageOS 18.1|Add Data| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|-|Add Data|Jun 2023|Frequent|Yes|Unknown|
-|09 Jun|Pixel Experience 12 |Add Data| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Add Data|Jun 2023|Unknown|Unknown|Yes|
+|09 Jun|Pixel Experience 12 |Add Data| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|-|Add Data|Jun 2023|Unknown|Unknown|Yes|
 |07 Feb|AOSP 10|Add Data| [Download](https://ci.android.com/builds/branches/aosp-android10-gsi/grid?)|-|Add Data|Dec 2022|Slow|Unknown|No|
