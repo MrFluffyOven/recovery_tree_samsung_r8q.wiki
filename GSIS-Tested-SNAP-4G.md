@@ -62,5 +62,5 @@ If calls arent working use samsung audio Policy
 |11 June|LineageOS 19.1|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Frequent|Yes|Unknown|
 |09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Unknown|Unknown|Yes|
-|24 Feb|FluidOS|-|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
+|24 Feb|FluidOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |07 Feb|AOSP 10|Not Working| [Download](https://ci.android.com/builds/branches/aosp-android10-gsi/grid?)|MrFluffyOven|Kernel Panic|Dec 2022|Slow|Unknown|No|
