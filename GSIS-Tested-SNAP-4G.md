@@ -47,6 +47,7 @@ If calls arent working use samsung audio Policy
 |24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Treble Setting Req|Jan 2023|Slow|Unknown|Yes|
+|15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Bluetooth Audio not supported(No Treble Menu)|Aug 2023|Quaterly|Yes|Yes|
 
 
 **Android 10 - 12**
