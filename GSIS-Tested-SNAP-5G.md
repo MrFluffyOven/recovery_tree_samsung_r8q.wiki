@@ -49,7 +49,7 @@ If calls arent working use samsung audio Policy
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |07 July|AOSP 12|Add Data|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|-|Not Tested|July 2023|Frequent|Yes|No|
-|06 July|AOSP 11|Not Tested|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|-|Not Tested|July 2023|Frequent|Yes|No|
+|06 July|AOSP 11|Add Data|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|-|Not Tested|July 2023|Frequent|Yes|No|
 |20 June|/e/ OS q|Add Data|[e Foundation](https://e.foundation/)/[Installation](https://doc.e.foundation/how-tos/install-GSI)|-|Add Data|June 2023|Frequent|Yes|No|
 |18 June|LeOS (19.1)|Add Data| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|-|Add Data|June 2023|Frequent|Yes|No, Not Flashable|
 |11 June|LineageOS 19.1|Add Data|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|-|Add Data|June 2023|Frequent|Yes|Yes|
