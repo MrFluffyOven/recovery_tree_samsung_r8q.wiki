@@ -61,3 +61,6 @@ Project Treble, PHH Treble Settings, The Wiki that Created this one
 
 **MrFluffyOven**
 GSI Test Chart for S20FE Snap
+
+**Nippon**
+Pixel 14 Beta 3.1 (Pixel 4a Port)
