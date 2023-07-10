@@ -54,7 +54,7 @@ ProjectBlaze
 GoogleGSI
 
 **e Foundation**
-/e/ OS 1
+/e/ OS Q
 
 **Phhusson**
 Project Treble, PHH Treble Settings, The Wiki that Created this one
