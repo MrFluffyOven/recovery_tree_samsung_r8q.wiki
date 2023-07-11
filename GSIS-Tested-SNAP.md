@@ -14,6 +14,8 @@ If calls arent working use samsung audio Policy
 
 voLTE will not work on the phones I'm hearing due to Samsungs implementation of the features
 
+[Telegram S20FE Modding Group](https://t.me/s20femodding/1)
+
 **Android 14**
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
