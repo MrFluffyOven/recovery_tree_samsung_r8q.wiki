@@ -10,6 +10,10 @@ Samsung Features: Enable access to all cameras
 
 If calls arent working use samsung audio Policy
 
+5G Model has all the same bugs, but I'm hearing there is some trouble getting Mobile network connected on the 5G Model
+
+voLTE will not work on the phones I'm hearing due to Samsungs implementation of the features
+
 **Android 14**
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
