@@ -34,6 +34,7 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 |06 July|Google GSI|Fully Functional|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|MrFluffyOven|Unknown|Aug 2022|Frequent|Yes|No|
 |06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|No|
 |05 July|AlphaDroid|Fully Functional|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)|MrFluffyOven|Treble Setting Req, Bugged Fingerprint Scanner|June 2023|Slow|Yes|Yes|
+|07 July|LeOS 20 & T|Fully Functional|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|MtFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|No, Not flashable|
 |05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |02 July|Evolution X|Fully Functional|[Telegram](https://t.me/pixelexperiencegsi) / [Download](https://github.com/ponces/treble_build_evo/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
 |01 July|Miku UI|Fully Functional|[Download](https://github.com/xiaoleGun/treble_build_miku/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
@@ -41,7 +42,6 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 |22 Jun|LineageOS TD-based|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |21 Jun|LineageOS "Light"|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-light.4509315/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |21 Jun|BiancaProject|Fully Functional|[Telegram](https://t.me/shirayuki_plygrnd) / [Download](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|MrFluffyOven|Treble Setting Req|May 2023|Frequent|Unknown|Unknown|
-|17 June|LeOS 20 & T|Fully Functional|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|MtFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|No, Not flashable|
 |16 June|LeaOS|Fully Functional|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|MrFluffyOven|Unknown|June 2023|Slow|Unknown|Yes|
 |27 May|BananaDroid|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
 |24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
