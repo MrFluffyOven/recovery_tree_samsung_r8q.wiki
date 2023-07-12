@@ -26,7 +26,7 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 **Android 13**		
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|10 July|LeaOS: Lineage 20 (A13.1) (altairfr)|Fully Functional|[Download](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|MrFluffyOven|No Bugs|July 2023|Unknown|Unknown|Yes|
+|10 July|LeaOS: Lineage 20 (A13.1) (Iceows)|Fully Functional|[Download](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|MrFluffyOven|No Bugs|July 2023|Unknown|Unknown|Yes|
 |09 July|Superior OS|Not Working|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|MrFluffyOven|Won't Boot|July 2023|Extra Frequent|Yes|Yes|
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
 |07 July|crDroid|Partially|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| MrFluffyOven|Treble Setting Req, Wifi wont connect during setup, bluetooth appears to be broken on this version|June 2023|Frequent|Yes|Yes|
@@ -41,7 +41,7 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 |22 Jun|LineageOS TD-based (AndyYan)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |21 Jun|LineageOS "Light"(AndyYan)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-light.4509315/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |21 Jun|BiancaProject|Fully Functional|[Telegram](https://t.me/shirayuki_plygrnd) / [Download](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|MrFluffyOven|Treble Setting Req|May 2023|Frequent|Unknown|Unknown|
-|16 June|LeaOS|Fully Functional|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|MrFluffyOven|Unknown|June 2023|Slow|Unknown|Yes|
+|16 June|LeaOS: AOSP 13 (Iceows)|Fully Functional|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|MrFluffyOven|Unknown|June 2023|Slow|Unknown|Yes|
 |27 May|BananaDroid|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
 |24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
 |21 May|Xtended|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|May 2023|Unknown|Unknown|Yes|
