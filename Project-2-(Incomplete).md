@@ -1,3 +1,24 @@
+**Testers are Welcome to Edit Their GSI testing Results in.**
+
+If your screen is suspiciously dim, setup your phone, wait for the PHH menu to appear and turn any misc setting on and back off, then turn your brightness on full
+
+**Main Treble Settings required:**
+
+Misc: Use System Wide BT HAL
+
+Samsung Features: Enable access to all cameras
+
+If calls arent working use samsung audio Policy
+
+5G Model has all the same bugs, but I'm hearing there is some trouble getting Mobile network connected on the 5G Model
+
+voLTE will not work on the phones I'm hearing due to Samsungs implementation of the features
+
+S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI below android 11 will not work, do not attempt to flash an android 10 or below GSI
+
+**Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
+
+[Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
 **Android 13 & 14**
 
