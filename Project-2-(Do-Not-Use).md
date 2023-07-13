@@ -33,7 +33,7 @@
 |:-:|:-:|:-:|:-:|:-:|
 |Bluetooth|Not Working|Working|Working|Not Working|
 |Gapps|Working|Working|Working|Working|
-|TrebleMenu|Unavalible|Avalible|Avalible|Unavalible
+|TrebleMenu|Unavailible|Availible|Avalible|Unavailible
 |SELinux|
 |Speakerphone|
 |Security|April 2023|March 2023|Feb 2023|Augest 2022|
