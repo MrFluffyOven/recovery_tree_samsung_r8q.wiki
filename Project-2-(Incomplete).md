@@ -31,8 +31,8 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |Fingerprint|X|X|Working|-|Working|Working|X|X|Working|Working|Working|Working|
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
 |TrebleMenu|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
-|SELinux|X|X|X|-|X|
-|Speakerphone|Working|Working|Working|-|Working|
+|SELinux|X|X|X|-|X|X|X|X|
+|Speakerphone|Working|Working|Working|-|Working|Working|Working|X|
 |Security|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|
 |PureBlack Theme|X|Yes|Yes|-|Yes|
 |voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
@@ -52,7 +52,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |SELinux|
 |Speakerphone|
 |Security|June 2023|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
-|PureBlack Theme|Yes|Yes|
+|PureBlack Theme|Yes|Yes|Yes|Yes|Yes|
 |voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
 |Developer|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|Ponces|
 |Android|13|13|13|13|13|13|13|13|13|13|13|13|
