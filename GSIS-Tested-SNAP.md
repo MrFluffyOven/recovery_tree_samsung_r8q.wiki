@@ -51,7 +51,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|Broken|
 |21 May|Xtended|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|
 |17 May|Derpfest|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|
-|13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|Slow|Unknown|No|
+|13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|X|No|No|
 |10 May|LeafOS 2.0 BETA|Partially|[DL](https://dl.leafos.org/beta/leaf_gsi_arm64/) / [Telegram](https://t.me/leafos)|MrFluffyOven|Boots|May 2023|Slow|Yes|Included, Certification Problem|
 |06 May|Pixel Extended|-|[Download](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)|-|-|May 2023|Slow|Unknown|Yes|
 |03 May|Pixel Experience (Plus)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-unofficial-12-pixel-experience.4354695/) / [Download](https://github.com/ponces/treble_build_pe/releases/) / [Telegram](https://t.me/pixelexperiencegsi)|MrFluffyOven|Boots|May 2023|Medium|Unknown|Yes|Broken|
@@ -61,7 +61,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Boots|Feb 2023|Slow|Unknown|No|
 |24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
 |10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
-|20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|Slow|Unknown|Yes|
+|20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|X|No|Yes|
 |15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Boots|Aug 2023|Quaterly|Yes|Yes|Works|-|-|Broken
 
 
