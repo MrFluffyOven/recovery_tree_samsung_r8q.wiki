@@ -54,15 +54,15 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|Slow|Unknown|No|
 |10 May|LeafOS 2.0 BETA|Partially|[DL](https://dl.leafos.org/beta/leaf_gsi_arm64/) / [Telegram](https://t.me/leafos)|MrFluffyOven|Boots|May 2023|Slow|Yes|Included, Certification Problem|
 |06 May|Pixel Extended|-|[Download](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)|-|-|May 2023|Slow|Unknown|Yes|
-|03 May|Pixel Experience (Plus)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-unofficial-12-pixel-experience.4354695/) / [Download](https://github.com/ponces/treble_build_pe/releases/) / [Telegram](https://t.me/pixelexperiencegsi)|MrFluffyOven|Treble Setting Req|May 2023|Medium|Unknown|Yes|Broken|
+|03 May|Pixel Experience (Plus)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-unofficial-12-pixel-experience.4354695/) / [Download](https://github.com/ponces/treble_build_pe/releases/) / [Telegram](https://t.me/pixelexperiencegsi)|MrFluffyOven|Boots|May 2023|Medium|Unknown|Yes|Broken|
 |20 Apr|Stock Android 13 (Beta)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|MrFluffyOven|Boots|Apr 2023|Quaterly|Yes|Yes|Working|-|-|Broken|
-|25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|MrFluffyOven|Treble Setting Req|March 2023|Slow|Unknown|Yes|Working|
+|25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|MrFluffyOven|Boots|March 2023|Slow|Unknown|Yes|Working|
 |20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Naz is busy, Update Confirmed|Yes|
 |18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Boots|Feb 2023|Slow|Unknown|No|
-|24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
+|24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
 |10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|Slow|Unknown|Yes|
-|15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Bluetooth Audio not supported(No Treble Menu)|Aug 2023|Quaterly|Yes|Yes|
+|15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Boots|Aug 2023|Quaterly|Yes|Yes|Works|-|-|Broken
 
 
 **Android 11 - 12**
