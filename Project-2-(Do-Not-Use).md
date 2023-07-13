@@ -1,7 +1,7 @@
 **July 2023**
 |**GSI NAME**|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS|YAAP|crDroid|AOSP|AlphaDroid|LeOS20|ArrowOS|EvolutionX|MikuUI|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|Bluetooth|Broken|-|Working|-|-|Broken|Broken|Working|-|Working|Working|-|
+|Bluetooth|Broken|Working|Working|-|-|Broken|Broken|Working|-|Working|Working|-|
 |Fingerprint|Broken|Broken|Working|-|Working|Working|Broken|Broken|Working|Working|Working|Working|
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
 |TrebleMenu|Unaivalable|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
