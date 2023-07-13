@@ -70,7 +70,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |07 July|AOSP 12|Not Working|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|MrFluffyOven|Unable to flash (Super.img)|July 2023|Frequent|Yes|No|
 |06 July|AOSP 11|Stuck on Android Boot Screen|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|MrFluffyOven|Boot Failure|July 2023|Frequent|Yes|No|
-|20 June|/e/ OS q|Not Working|[e Foundation](https://e.foundation/)/[Installation](https://doc.e.foundation/how-tos/install-GSI)|MrFluffyOven|Kernel Panic|June 2023|Frequent|Yes|No|
 |18 June|LeOS (19.1)|Incompatible| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|Incompatible|Incompatible|June 2023|Frequent|Yes|No, Not Flashable|
 |11 June|LineageOS 19.1|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
 |09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Frequent|Yes|Unknown|
