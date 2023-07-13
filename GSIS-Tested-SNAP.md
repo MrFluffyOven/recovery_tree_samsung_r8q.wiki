@@ -38,8 +38,8 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Boots|June 2023|Frequent|Yes|No|Works|-|Works|Broken|
 |05 July|AlphaDroid|Fully Functional|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)|MrFluffyOven|Boots|June 2023|Slow|Yes|Yes|Broken|-|Works|-|
 |05 July|LeOS 20 & T|Fully Functional|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|MrFluffyOven|Boots|July 2023|Frequent|Yes|No, Not flashable|Works|
-|05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
-|02 July|Evolution X|Fully Functional|[Telegram](https://t.me/pixelexperiencegsi) / [Download](https://github.com/ponces/treble_build_evo/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
+|05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|
+|02 July|Evolution X|Fully Functional|[Telegram](https://t.me/pixelexperiencegsi) / [Download](https://github.com/ponces/treble_build_evo/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
 |01 July|Miku UI|Fully Functional|[Download](https://github.com/xiaoleGun/treble_build_miku/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
 |26 June|Project Elixir|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-rom-project-elixir-3-5-android-13-0-aosp-official-13-01-2023.4541063/) / [Download](https://www.pling.com/p/1960767/) / [Telegram](https://t.me/universalgsi)|MrFluffyOven|Boots|June 2023|Medium|Yes|Yes|Works|
 |22 Jun|LineageOS TD-based (AndyYan)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|Works|
