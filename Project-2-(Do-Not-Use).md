@@ -6,8 +6,8 @@
 **July 2023**
 |**GSI NAME**|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS|YAAP|crDroid|AOSP|AlphaDroid|LeOS20|ArrowOS|EvolutionX|MikuUI|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|Bluetooth|Broken|Working|Working|-|-|Broken|Broken|Working|-|Working|Working|-|
-|Fingerprint|Broken|Broken|Working|-|Working|Working|Broken|Broken|Working|Working|Working|Working|
+|Bluetooth|X|Working|Working|-|-|X|X|X|-|Working|Working|-|
+|Fingerprint|X|X|Working|-|Working|Working|X|X|Working|Working|Working|Working|
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
 |TrebleMenu|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|X|X|
@@ -22,7 +22,7 @@
 |**GSI NAME**|Project Elixir|LineageOS20 TD|LineageOS20 Light|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|PixelExperience+|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Bluetooth|Working|Working|Working|-|Working|Working|-|-|-|Working|-|-|
-|Fingerprint|Working|Working|Working|-|Working|Broken|Broken|-|Working|Working|-|Broken|
+|Fingerprint|Working|Working|Working|-|Working|X|X|-|Working|Working|-|X|
 |Gapps|Working|Working|Working|-|Working|Working|-|-|Working|Working|-|Working|
 |TrebleMenu|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|
