@@ -10,8 +10,8 @@
 |Fingerprint|Broken|Broken|Working|-|Working|Working|Broken|Broken|Working|Working|Working|Working|
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
 |TrebleMenu|Unaivalable|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
-|SELinux|
-|Speakerphone|
+|SELinux|-|X|
+|Speakerphone|Working
 |Security|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|
 |Developer|Google|MisterZtr|Iceows|ChonDoe|Ahnet|Nazim|Phhusson|KoysX|Harvey186|Nazim|Ponces|xiaoleGun|
 |Android|14|13.1|13|13|13|13|13|13|13|13|13|13|
