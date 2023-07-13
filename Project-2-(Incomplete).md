@@ -24,7 +24,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 
 
-**July 2023**
+**July 2023** NOT READY
 |**GSI NAME**|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS|YAAP|crDroid|AOSP|AlphaDroid|LeOS20|ArrowOS|EvolutionX|MikuUI|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Bluetooth|X|Working|Working|-|Working|X|X|X|-|Working|Working|-|
