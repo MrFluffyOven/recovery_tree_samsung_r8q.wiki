@@ -14,6 +14,8 @@ If calls arent working use samsung audio Policy
 
 voLTE will not work on the phones I'm hearing due to Samsungs implementation of the features
 
+S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI below android 11 will not work, do not attempt to flash an android 10 or below GSI
+
 **Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
@@ -63,7 +65,7 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 |15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Bluetooth Audio not supported(No Treble Menu)|Aug 2023|Quaterly|Yes|Yes|
 
 
-**Android 10 - 12**
+**Android 11 - 12**
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |07 July|AOSP 12|Not Working|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|MrFluffyOven|Unable to flash (Super.img)|July 2023|Frequent|Yes|No|
@@ -74,4 +76,3 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 |09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Frequent|Yes|Unknown|
 |09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Unknown|Unknown|Yes|
 |24 Feb|FluidOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Treble Setting Req|Feb 2023|Slow|Unknown|Yes|
-|07 Feb|AOSP 10|Not Working| [Download](https://ci.android.com/builds/branches/aosp-android10-gsi/grid?)|MrFluffyOven|Kernel Panic|Dec 2022|Slow|Unknown|No|
