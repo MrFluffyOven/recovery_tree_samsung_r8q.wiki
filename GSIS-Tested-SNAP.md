@@ -49,7 +49,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |16 June|LeaOS: AOSP 13 (Iceows)|Fully Functional|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|MrFluffyOven|Boots|June 2023|Slow|Unknown|Yes|Works|
 |11 June|RisingOS|Partially|[Download](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|MrFluffyOven|Boots|June 2023|Unknown|Yes, Restore Broken|Yes|Broken|-|
 |27 May|BananaDroid|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|Works|
-|24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|Broken|
 |21 May|Xtended|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|
 |17 May|Derpfest|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|
 |10 May|LeafOS 2.0 BETA|Partially|[DL](https://dl.leafos.org/beta/leaf_gsi_arm64/) / [Telegram](https://t.me/leafos)|MrFluffyOven|Boots|May 2023|Slow|Yes|Included, Certification Problem|
@@ -65,6 +64,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **Android 13 (Discontinued)**
 Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|X|No|Yes|Broken|
 |13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|X|No|No|
 |10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|X|No|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|X|No|Yes|
