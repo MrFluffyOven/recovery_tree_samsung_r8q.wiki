@@ -17,6 +17,8 @@
 |Android|14|13.1|13|13|13|13|13|13|13|13|13|13|
 |Release Day|10th|10th|9th|8th|7th|6th|6th|5th|5th|5th|2nd|1st|
 |PureBlack Theme|X|Yes|
+|voLTE|X|X|X|X|X|X|X|X|X|X|X|
+
 
 **May - June 2023**
 |**GSI NAME**|Project Elixir|LineageOS20 TD|LineageOS20 Light|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|PixelExperience+|		
