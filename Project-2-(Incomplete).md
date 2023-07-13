@@ -90,6 +90,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 <details>
 <summary>Discontinued GSIs</summary>
 <br>
+
 **Android 13 (Discontinued)**
 
 |Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
