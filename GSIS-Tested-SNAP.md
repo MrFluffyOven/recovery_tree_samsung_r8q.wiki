@@ -21,15 +21,15 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
 **Android 14**
-|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |July 11|Pixel 14 Beta 4|Not Working|[Download](https://sourceforge.net/projects/nippongsi/files/Pixel%20-%20Pixel-14.0-4a5G-Beta4%20-%20YMTGC89JO7/Pixel-14.0-4a5G-Beta4-AB-14-20230711-nipponGSI.img.gz)|MrFluffyOven|Kernel Panic|July 2023|Pixel 4a Port, One off Experiment|Experiment Only|Yes|
 |July 11|Android 14 Beta 4|Partially|[Download](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|MrFluffyOven|Bluetooth Audio Unsupported, no PHH Treble Menu|July 2023|Test Version|Test Version|Yes|
 |15 June|Pixel 14 Beta 3.1|Working with Bugs|[Download](https://sourceforge.net/projects/nippongsi/files/Pixel%20-%20Pixel-14.0-Beta3.1-phh%20-%20HAG5AZVFOZ/Pixel-14.0-Beta3.1-phh-AB-14-20230615-nipponGSI.img.gz/download)|MrFluffyOven|Treble Setting Req,  Developer Options menu Closes, Camera Cutout in the wrong location|May 2023|Pixel 4a Port, one off Experiment|Experiment Only|Yes|
 
 **Android 13**		
-|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |10 July|LeaOS: Lineage 20 (A13.1) (Iceows)|Fully Functional|[Download](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|MrFluffyOven|No Bugs|July 2023|Unknown|Unknown|Yes|
 |09 July|Superior OS|Not Working|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|MrFluffyOven|Won't Boot|July 2023|Extra Frequent|Yes|Yes|
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Treble Setting Req|July 2023|Frequent|Yes|Yes|
@@ -66,8 +66,8 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 
 **Android 11 - 12**
-|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |07 July|AOSP 12|Not Working|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|MrFluffyOven|Unable to flash (Super.img)|July 2023|Frequent|Yes|No|
 |06 July|AOSP 11|Stuck on Android Boot Screen|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|MrFluffyOven|Boot Failure|July 2023|Frequent|Yes|No|
 |18 June|LeOS (19.1)|Incompatible| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|Incompatible|Incompatible|June 2023|Frequent|Yes|No, Not Flashable|
