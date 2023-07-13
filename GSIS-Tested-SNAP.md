@@ -35,7 +35,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
 |07 July|crDroid|Partially|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|Working|-|Working|Broken|
 |06 July|Google GSI|Fully Functional|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|MrFluffyOven|Boots|Aug 2022|Frequent|Yes|No|Works|-|Works|Broken|
-|06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|No|Works|-|Works|Broken|
+|06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Boots|June 2023|Frequent|Yes|No|Works|-|Works|Broken|
 |05 July|AlphaDroid|Fully Functional|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)|MrFluffyOven|Boots|June 2023|Slow|Yes|Yes|Broken|-|Works|-|
 |05 July|LeOS 20 & T|Fully Functional|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|MrFluffyOven|Boots|July 2023|Frequent|Yes|No, Not flashable|Works|
 |05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|MrFluffyOven|Treble Setting Req|June 2023|Frequent|Yes|Yes|
