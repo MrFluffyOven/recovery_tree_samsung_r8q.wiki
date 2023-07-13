@@ -58,7 +58,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|MrFluffyOven|Boots|March 2023|Slow|Unknown|Yes|Working|
 |20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)|MrFluffyOven|Boots|Feb 2023|Slow|Naz is busy, Update Confirmed|Yes|
 |18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Boots|Feb 2023|Slow|Unknown|No|
-|24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
 |15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Boots|Aug 2023|Quaterly|Yes|Yes|Works|-|-|Broken
 
 **Android 13 (Discontinued)**
@@ -66,7 +65,7 @@ Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Sti
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|X|No|Yes|Broken|
 |13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|X|No|No|
-|10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|X|No|Yes|
+|24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Boots|Feb 2023|X|No|Yes||10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|X|No|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|X|No|Yes|
 
 **Android 11 - 12**
