@@ -30,6 +30,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **Android 13**		
 |Updated|Image|Working?|Links|Tested By|Boots?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10 July|PixelOS|-|[Download](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|-|-|-|-|Yes|-|
 |10 July|LeaOS: Lineage 20 (A13.1) (Iceows)|Fully Functional|[Download](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|MrFluffyOven|Boots|July 2023|Unknown|Unknown|Yes|
 |09 July|Superior OS|Not Working|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|MrFluffyOven|Won't Boot|July 2023|Extra Frequent|Yes|Yes|
 |08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
