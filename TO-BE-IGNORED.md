@@ -26,3 +26,17 @@
 |Developer|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|Ponces|
 |Android|13|13|13|13|13|13|13|13|13|13|13|13|
 |Release Day|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|3rd (May)|
+
+
+**Other**
+|**GSI NAME**|A13B|AncientOS|SparkOS|A13|	
+|:-:|:-:|:-:|:-:|:-:|
+|Bluetooth|Not Working|Working|Working|Not Working|
+|Gapps|Working|Working|Working|Working|
+|TrebleMenu|Unavalible|Avalible|Avalible|Unavalible
+|SELinux|
+|Speakerphone|
+|Security|April 2023|March 2023|Feb 2023|Augest 2022|
+|Developer|Google|Nazim|Nazim|Google|
+|Android|13|13|13|13|
+|Release Day|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
