@@ -9,7 +9,7 @@
 |Bluetooth|Broken|Working|Working|-|-|Broken|Broken|Working|-|Working|Working|-|
 |Fingerprint|Broken|Broken|Working|-|Working|Working|Broken|Broken|Working|Working|Working|Working|
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
-|TrebleMenu|Unaivalable|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
+|TrebleMenu|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|-|X|
 |Speakerphone|Working|Working|
 |Security|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|
