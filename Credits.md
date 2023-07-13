@@ -64,3 +64,6 @@ GSI Test Chart for S20FE Snap
 
 **Nippon**
 Pixel 14 Beta 3.1 (Pixel 4a Port)
+
+**MisterZtr**
+PixelOS
