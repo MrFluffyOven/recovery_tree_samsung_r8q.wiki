@@ -32,9 +32,9 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
 |TrebleMenu|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|X|X|X|-|X|X|X|X|
-|Speakerphone|Working|Working|Working|-|Working|Working|Working|X|
+|Speakerphone|Working|Working|Working|-|Working|Working|Working|X||Working|Working|Working|
 |Security|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|
-|PureBlack Theme|X|Yes|Yes|-|Yes|
+|PureBlack Theme|X|Yes|Yes|-|Yes|Yes|Yes|Yes||Yes|Yes|Yes|
 |voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
 |Developer|Google|MisterZtr|Iceows|ChonDoe|Ahnet|Nazim|Phhusson|KoysX|Harvey186|Nazim|Ponces|xiaoleGun|
 |Android|14|13.1|13.1|13|13.1|13|13|13|13|13|13|13|
@@ -52,7 +52,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |SELinux|
 |Speakerphone|
 |Security|June 2023|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
-|PureBlack Theme|Yes|Yes|Yes|Yes|Yes|
+|PureBlack Theme|Yes|Yes|
 |voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
 |Developer|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|Ponces|
 |Android|13|13|13|13|13|13|13|13|13|13|13|13|
