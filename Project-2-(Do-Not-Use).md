@@ -4,7 +4,7 @@
 |Bluetooth|Broken|-|Working|-|-|Broken|Broken|Working|-|Working|Working|-|
 |Fingerprint|Broken|Broken|Working|-|Working|Working|Broken|Broken|Working|Working|Working|Working|
 |Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
-|TrebleMenu|Unavailible|Availible|Availible|-|Availible|Availible|Availible|Availible|Availible|Availible|Availible|Availible|
+|TrebleMenu|Unaivalable|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|
 |Speakerphone|
 |Security|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|
@@ -19,7 +19,7 @@
 |Bluetooth|Working|Working|Working|-|Working|Working|-|-|-|Working|-|-|
 |Fingerprint|Working|Working|Working|-|Working|Broken|Broken|-|Working|Working|-|Broken|
 |Gapps|Working|Working|Working|-|Working|Working|-|-|Working|Working|-|Working|
-|TrebleMenu|Availible|Availible|Availible|Availible|Availible|Availible|Availible|Availible|Availible|Availible|Availible|Availible|
+|TrebleMenu|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|
 |Speakerphone|
 |Security|June 2023|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
@@ -33,7 +33,7 @@
 |:-:|:-:|:-:|:-:|:-:|
 |Bluetooth|Not Working|Working|Working|Not Working|
 |Gapps|Working|Working|Working|Working|
-|TrebleMenu|Unavailible|Availible|Avalible|Unavailible
+|TrebleMenu|Unavailable|Available|Available|Unavailable
 |SELinux|
 |Speakerphone|
 |Security|April 2023|March 2023|Feb 2023|Augest 2022|
