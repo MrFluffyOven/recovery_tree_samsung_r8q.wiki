@@ -14,7 +14,7 @@ If calls arent working use samsung audio Policy
 
 voLTE will not work on the phones I'm hearing due to Samsungs implementation of the features
 
-**Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)[Telegram](https://t.me/projectxs20fe)**
+**Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
