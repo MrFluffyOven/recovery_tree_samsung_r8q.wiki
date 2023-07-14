@@ -32,11 +32,11 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **July 2023**
 |**GSI NAME**|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS (BROKEN)|YAAP|crDroid|AOSP|AlphaDroid (BROKEN)|LeOS20|ArrowOS|EvolutionX|MikuUI|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|Working|Working|-|Working|X|X|X|-|Working|Working|-|**Bluetooth**|
+|**Bluetooth**|X|Working|Working|-|Working|X|X|X|-|Working|Working|Working|**Bluetooth**|
 |**Fingerprint**|X|X|Working|-|Working|Working|X|X|Working|Working|Working|Working|**Fingerprint**|
 |**Gapps**|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|**Gapps**|
 |**TrebleMenu**|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|**TrebleMenu**|
-|**SELinux**|X|X|X|-|X|X|X|X|-|-|-|-|**SELinux**|
+|**SELinux**|X|X|X|-|X|X|X|X|-|-|-|Enforcing|**SELinux**|
 |**Speakerphone**|Working|Working|Working|-|Working|Working|Working|X||Working|Working|Working|**Speakerphone**|
 |**Security**|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|**Security**|
 |**PureBlack Theme**|X|Yes|Yes|-|Yes|Yes|Yes|Yes||Yes|Yes|Yes|**PureBlack Theme**|
