@@ -27,21 +27,30 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |July 11|Android 14 Beta 4|Partially|[Download](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|MrFluffyOven|Yes|July 2023|Test Version|Test Version|Yes|Works|-|Working|Not Working|
 |15 June|Pixel 14 Beta 3.1|Working with Bugs|[Download](https://sourceforge.net/projects/nippongsi/files/Pixel%20-%20Pixel-14.0-Beta3.1-phh%20-%20HAG5AZVFOZ/Pixel-14.0-Beta3.1-phh-AB-14-20230615-nipponGSI.img.gz/download)|MrFluffyOven|Treble Setting Req,  Developer Options menu Closes, Camera Cutout in the wrong location|May 2023|Pixel 4a Port, one off Experiment|Experiment Only|Yes|
 
-**Android 13**		
+
+**Android 13 & 14**
+
+**July 2023**
+|**GSI NAME**|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS|YAAP|crDroid|AOSP|AlphaDroid|LeOS20|ArrowOS|EvolutionX|MikuUI|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Bluetooth|X|Working|Working|-|Working|X|X|X|-|Working|Working|-|
+|Fingerprint|X|X|Working|-|Working|Working|X|X|Working|Working|Working|Working|
+|Gapps|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|
+|TrebleMenu|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|
+|SELinux|X|X|X|-|X|X|X|X|
+|Speakerphone|Working|Working|Working|-|Working|Working|Working|X||Working|Working|Working|
+|Security|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|
+|PureBlack Theme|X|Yes|Yes|-|Yes|Yes|Yes|Yes||Yes|Yes|Yes|
+|voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
+|Developer|Google|MisterZtr|Iceows|ChonDoe|Ahnet|Nazim|Phhusson|KoysX|Harvey186|Nazim|Ponces|xiaoleGun|
+|Android|14|13.1|13.1|13|13.1|13|13|13|13|13|13|13|
+|Release Day|10th|10th|9th|8th|7th|6th|6th|5th|5th|5th|2nd|1st|
+|Download|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/ChonDoit/treble_superior_patches/releases)|[Link](https://github.com/ahnet-69/treble_yaap/releases)|[Link](https://github.com/naz664/crDroid_gsi/releases)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases)|[Link](https://github.com/KoysX/treble_alpha_gsi/releases)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|[Link](https://github.com/ponces/treble_build_evo/releases)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases)
+
+
+**June and Before**		
 |Updated|Image|Working?|Links|Tested By|Boots?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|10 July|PixelOS|Working|[Download](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|MrFluffyOven|Boots|July 2023|To Early to say|Yes|Yes|Fingerprint Rear Mounted (Broken)|-|Working|-|
-|10 July|LeaOS: Lineage 20 (A13.1) (Iceows)|Fully Functional|[Download](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|MrFluffyOven|Boots|July 2023|Unknown|Unknown|Yes|
-|09 July|Superior OS|Not Working|[Telegram](https://t.me/elranchodecornelio/192) / [Download](https://github.com/ChonDoit/treble_superior_patches/releases)|MrFluffyOven|Won't Boot|July 2023|Extra Frequent|Yes|Yes|
-|08 July|YAAP|Fully Functional|[Telegram](https://t.me/ahnetgsi) / [Download](https://github.com/ahnet-69/treble_yaap/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
-|07 July|crDroid|Partially|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/crDroid_gsi/releases)| MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|Working|-|Working|Broken|
-|06 July|Google GSI|Fully Functional|[Downloads](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|MrFluffyOven|Boots|Aug 2022|Frequent|Yes|No|Works|-|Works|Broken|
-|06 July|AOSP|Fully Functional|[Download](https://github.com/TrebleDroid/treble_experimentations/releases)|MrFluffyOven|Boots|June 2023|Frequent|Yes|No|Works|-|Works|Broken|
-|05 July|AlphaDroid|Fully Functional|[Download](https://github.com/KoysX/treble_alpha_gsi/releases)|MrFluffyOven|Boots|June 2023|Slow|Yes|Yes|Broken|-|Works|-|
-|05 July|LeOS 20 & T|Fully Functional|[Download](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|MrFluffyOven|Boots|July 2023|Frequent|Yes|No, Not flashable|Works|
-|05 July|ArrowOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/ArrowOS_gsi/releases)|MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|
-|02 July|Evolution X|Fully Functional|[Telegram](https://t.me/pixelexperiencegsi) / [Download](https://github.com/ponces/treble_build_evo/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
-|01 July|Miku UI|Fully Functional|[Download](https://github.com/xiaoleGun/treble_build_miku/releases)|MrFluffyOven|Boots|July 2023|Frequent|Yes|Yes|
 |26 June|Project Elixir|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-rom-project-elixir-3-5-android-13-0-aosp-official-13-01-2023.4541063/) / [Download](https://www.pling.com/p/1960767/) / [Telegram](https://t.me/universalgsi)|MrFluffyOven|Boots|June 2023|Medium|Yes|Yes|Works|
 |22 Jun|LineageOS TD-based (AndyYan)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|Works|
 |21 Jun|LineageOS "Light"(AndyYan)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-light.4509315/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/)|MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|Works|
