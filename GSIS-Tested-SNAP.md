@@ -33,14 +33,14 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**GSI NAME**|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS (BROKEN)|YAAP|crDroid|AOSP|AlphaDroid (BROKEN)|LeOS20|ArrowOS|EvolutionX|MikuUI|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||X|Working|Working|-|Working|X|X|X|-|Working|Working|Working|**Bluetooth**|
-|**Fingerprint**||X|X|Working|-|Working|Working|X|X|Working|Working|Working|Working|**Fingerprint**|
-|**Gapps**||Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|**Gapps**|
-|**TrebleMenu**||X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|**TrebleMenu**|
-|**SELinux**||X|X|X|-|X|X|X|X|-|X|Enforcing|Enforcing|**SELinux**|
-|**Speakerphone**||Working|Working|Working|-|Working|Working|Working|X||Working|Working|Working|**Speakerphone**|
+|**Fingerprint**|Working|X|X|Working|-|Working|Working|X|X|Working|Working|Working|Working|**Fingerprint**|
+|**Gapps**|Yes|Working|Working|Working|-|Working|Working|Not Included|Working|Will Never Work|Working|Working|Working|**Gapps**|
+|**TrebleMenu**|Available|X|Available|Available|-|Available|Available|Available|Available|Available|Available|Available|Available|**TrebleMenu**|
+|**SELinux**|X|X|X|X|-|X|X|X|X|X|X|Enforcing|Enforcing|**SELinux**|
+|**Speakerphone**|Yes|Working|Working|Working|-|Working|Working|Working|X||Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|-|June 2023|June 2023|June 2023|**Security**|
-|**PureBlack Theme**||X|Yes|Yes|-|Yes|Yes|Yes|Yes||Yes|Yes|Yes|**PureBlack Theme**|
-|**voLTE**||X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
+|**PureBlack Theme**|X|X|Yes|Yes|-|Yes|Yes|Yes|Yes||Yes|Yes|Yes|**PureBlack Theme**|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
 |**Developer**|Ponces|Google|MisterZtr|Iceows|ChonDoe|Ahnet|Nazim|Phhusson|KoysX|Harvey186|Nazim|Ponces|xiaoleGun|**Developer**|
 |**Android**|13.1|14|13.1|13.1|13|13.1|13.1|13.1|13.1|13|13.1|13.1|13.1|**Android**|
 |**Release Day**|13th|10th|10th|9th|8th|7th|6th|6th|5th|5th|5th|2nd|1st|**Release Day**|
