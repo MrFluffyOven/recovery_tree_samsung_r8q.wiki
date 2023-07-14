@@ -32,20 +32,20 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 
 **May - June 2023**
-|**GSI NAME**|Project Elixir|LineageOS20 TD|LineageOS20 Light|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|PixelExperience+|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|Bluetooth|Working|Working|Working|-|Working|Working|-|-|-|Working|-|-|
-|Fingerprint|Working|Working|Working|-|Working|X|X|-|Working|Working|-|X|
-|Gapps|Working|Working|Working|-|Working|Working|-|-|Working|Working|-|Working|
-|TrebleMenu|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|
+|**GSI NAME**|Project Elixir|LineageOS20 TD|LineageOS20 Light|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|Bluetooth|Working|Working|Working|-|Working|Working|-|-|-|Working|-|
+|Fingerprint|Working|Working|Working|-|Working|X|X|-|Working|Working|-|
+|Gapps|Working|Working|Working|-|Working|Working|-|-|Working|Working|-|
+|TrebleMenu|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|
 |SELinux|
 |Speakerphone|
-|Security|June 2023|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
+|Security|June 2023|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
 |PureBlack Theme|Yes|Yes|
-|voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
-|Developer|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|Ponces|
-|Android|13|13|13|13|13|13|13|13|13|13|13|13|
-|Release Day|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|3rd (May)|
+|voLTE|X|X|X|X|X|X|X|X|X|X|X|
+|Developer|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
+|Android|13|13|13|13|13|13|13|13|13|13|13|
+|Release Day|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
 
 
 **Other**
