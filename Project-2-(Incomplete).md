@@ -74,18 +74,3 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Frequent|Yes|Unknown|
 |09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Unknown|Unknown|Yes|
 |24 Feb|FluidOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
-
-<br>
-<details>
-<summary>Discontinued GSIs</summary>
-<br>
-
-**Android 13 (Discontinued)**
-
-|Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|X|No|Yes|Broken|
-|13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|X|No|No|
-|18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Boots|Feb 2023|X|No|No|
-|24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Boots|Feb 2023|X|No|Yes||10 Feb|Cherish OS|Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|X|No|Yes|
-|20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|X|No|Yes|
