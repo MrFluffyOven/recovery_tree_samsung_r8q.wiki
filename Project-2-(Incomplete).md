@@ -39,7 +39,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |Developer|Google|MisterZtr|Iceows|ChonDoe|Ahnet|Nazim|Phhusson|KoysX|Harvey186|Nazim|Ponces|xiaoleGun|
 |Android|14|13.1|13.1|13|13.1|13|13|13|13|13|13|13|
 |Release Day|10th|10th|9th|8th|7th|6th|6th|5th|5th|5th|2nd|1st|
-|Download|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()|[Link]()
+|Download|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/ChonDoit/treble_superior_patches/releases)|[Link](https://github.com/ahnet-69/treble_yaap/releases)|[Link](https://github.com/naz664/crDroid_gsi/releases)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases)|[Link](https://github.com/KoysX/treble_alpha_gsi/releases)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|[Link](https://github.com/ponces/treble_build_evo/releases)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases)
 
 
 
