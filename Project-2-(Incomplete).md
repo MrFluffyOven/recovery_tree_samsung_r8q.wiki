@@ -32,21 +32,21 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 
 **May - June 2023**
-|**GSI NAME**|Project Elixir|LineageOS20 TD|LineageOS20 Light|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working|Working|-|Working|Working|-|-|-|Working|-|
-|**Fingerprint**|Working|Working|Working|-|Working|X|X|-|Working|Working|-|
-|**Gapps**|Working|Working|Working|-|Working|Working|-|-|Working|Working|-|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Available|**Available**|Available|Available|Available|Available|
+|**GSI NAME**|Project Elixir|LineageOS20 TD|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|Working|-|Working|Working|-|-|-|Working|-|
+|**Fingerprint**|Working|Working|-|Working|X|X|-|Working|Working|-|
+|**Gapps**|Working|Working|-|Working|Working|-|-|Working|Working|-|
+|**TrebleMenu**|Available|Available|Available|Available|Available|**Available**|Available|Available|Available|Available|
 |**SELinux**|
 |**Speakerphone**|
-|**Security**|June 2023|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
+|**Security**|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
 |**PureBlack Theme**|Yes|Yes|
-|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|
-|**Developer**|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
-|**Android**|13|13|13|13|13|13|13|13|13|13|13|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|
+|**Developer**|Lynix&KrutosX|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
+|**Android**|13|13|13|13|13|13|13|13|13|13|
 |**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230715-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|
 
 
 **Other**
