@@ -65,18 +65,13 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Developer**|Lynix&KrutosX|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
 |**Android**|13|13|13|13|13|13|13|13|13|13|
 |**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)
 
 
 
 **June and Before**		
 |Updated|Image|Working?|Links|Tested By|Boots?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|26 June|Project Elixir|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-rom-project-elixir-3-5-android-13-0-aosp-official-13-01-2023.4541063/) / [Download](https://www.pling.com/p/1960767/) / [Telegram](https://t.me/universalgsi)|MrFluffyOven|Boots|June 2023|Medium|Yes|Yes|Works|
-|22 Jun|LineageOS TD-based (AndyYan)|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-13-lineageos-20-trebledroid-based.4517345/) / [Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/)|MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|Works|
-|21 Jun|BiancaProject|Fully Functional|[Telegram](https://t.me/shirayuki_plygrnd) / [Download](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|MrFluffyOven|Boots|May 2023|Frequent|Unknown|Unknown|
-|16 June|LeaOS: AOSP 13 (Iceows)|Fully Functional|[Telegram](https://t.me/leaos_group) / [Downloads](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|MrFluffyOven|Boots|June 2023|Slow|Unknown|Yes|Works|
-|11 June|RisingOS|Partially|[Download](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|MrFluffyOven|Boots|June 2023|Unknown|Yes, Restore Broken|Yes|Broken|-|
 |27 May|BananaDroid|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|Works|
 |21 May|Xtended|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|
 |17 May|Derpfest|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|
