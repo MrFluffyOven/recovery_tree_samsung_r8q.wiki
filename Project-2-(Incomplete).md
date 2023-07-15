@@ -46,7 +46,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Developer**|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
 |**Android**|13|13|13|13|13|13|13|13|13|13|13|
 |**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/https%3A%2F%2Fprivate.projectelixiros.com%2Fthirteen%2Fgsi%2FProjectElixir_3.9_arm64_bgN-13.0-20230626-1831-OFFICIAL.img.xz)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|
 
 
 **Other**
