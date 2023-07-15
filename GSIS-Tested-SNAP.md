@@ -72,7 +72,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **May and Before**		
 |Updated|Image|Working?|Links|Tested By|Boots?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|06 May|Pixel Extended|-|[Download](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)|-|-|May 2023|Slow|Unknown|Yes|
 |20 Apr|Stock Android 13 (Beta)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|MrFluffyOven|Boots|Apr 2023|Quaterly|Yes|Yes|Working|-|-|Broken|
 |25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|MrFluffyOven|Boots|March 2023|Slow|Unknown|Yes|Working|
 |20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)|MrFluffyOven|Boots|Feb 2023|Slow|Naz is busy, Update Confirmed|Yes|
