@@ -69,7 +69,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 
 
-**June and Before**		
+**May and Before**		
 |Updated|Image|Working?|Links|Tested By|Boots?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |27 May|BananaDroid|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|MrFluffyOven|Boots|May 2023|Unknown|Unknown|Yes|Works|
