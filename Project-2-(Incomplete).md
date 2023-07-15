@@ -46,7 +46,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Developer**|Lynix&KrutosX|AndyYan|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
 |**Android**|13|13|13|13|13|13|13|13|13|13|13|
 |**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230715-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|
 
 
 **Other**
