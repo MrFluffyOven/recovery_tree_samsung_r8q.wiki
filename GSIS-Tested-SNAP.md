@@ -16,7 +16,22 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 
 S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI below android 11 will not work, do not attempt to flash an android 10 or below GSI
 
-**Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
+**Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that |**GSI NAME**|Project Elixir|LineageOS20 TD|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|Working|-|Working|Working|-|-|-|Working|-|
+|**Fingerprint**|Working|Working|-|Working|X|X|-|Working|Working|-|
+|**Gapps**|Working|Working|-|Working|Working|-|-|Working|Working|-|
+|**TrebleMenu**|Available|Available|Available|Available|Available|**Available**|Available|Available|Available|Available|
+|**SELinux**|Enforcing|
+|**Speakerphone**|Working|
+|**Security**|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
+|**PureBlack Theme**|Yes|Yes|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|
+|**Developer**|Lynix&KrutosX|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
+|**Android**|13|13|13|13|13|13|13|13|13|13|
+|**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|
+on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
@@ -45,6 +60,28 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Android**|13.1|13.1|14|13.1|13.1|13|13.1|13.1|13.1|13.1|13|13.1|13.1|13.1|**Android**|
 |**Release Day**|15th|13th|10th|10th|9th|8th|7th|6th|6th|5th|5th|5th|2nd|1st|**Release Day**|
 |**Download**|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230715-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.07.13-plus/PixelExperience_Plus_arm64-ab-13.0-20230713-UNOFFICIAL.img.xz)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/ChonDoit/treble_superior_patches/releases)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230708/YAAP-UNOFFICIAL-20230707-arm64-bgN.img.xz)|[Link](https://github.com/naz664/crDroid_gsi/releases/download/v2023.07.07/crDroid-9.6-arm64_bgN-Unofficial.img.xz)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20230706/system-td-arm64-ab-vanilla.img.xz)|[Link](https://github.com/KoysX/treble_alpha_gsi/releases)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.07.02/evolution_arm64-ab-7.9.4-unofficial-20230702.img.xz)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.17.2/MikuUI-TDA-0.17.2-arm64-ab-gapps-20230701-UNOFFICIAL.zip)|**Download**|
+
+
+
+
+
+**May-June (Currently Working on)**
+|**GSI NAME**|Project Elixir|LineageOS20 TD|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|Working|-|Working|Working|-|-|-|Working|-|
+|**Fingerprint**|Working|Working|-|Working|X|X|-|Working|Working|-|
+|**Gapps**|Working|Working|-|Working|Working|-|-|Working|Working|-|
+|**TrebleMenu**|Available|Available|Available|Available|Available|**Available**|Available|Available|Available|Available|
+|**SELinux**|Enforcing|
+|**Speakerphone**|Working|
+|**Security**|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
+|**PureBlack Theme**|Yes|Yes|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|
+|**Developer**|Lynix&KrutosX|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
+|**Android**|13|13|13|13|13|13|13|13|13|13|
+|**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|
+
 
 
 **June and Before**		
