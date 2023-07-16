@@ -53,14 +53,14 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **May-June (Currently Working on)**
 |**GSI NAME**|Project Elixir|LineageOS20 TD|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working|-|Working|Working|-|-|-|Working|-|
-|**Fingerprint**|Working|Working|-|Working|X|X|-|Working|Working|-|
-|**Gapps**|Working|Working|-|Working|Working|-|-|Working|Certification Error|-|
+|**Bluetooth**|Working|Working|-|Working|Working|Working|-|-|Working|-|
+|**Fingerprint**|Working|Working|-|Working|X|Working|-|Working|Working|-|
+|**Gapps**|Working|Working|-|Working|Working|Working|-|Working|Certification Error|-|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|
-|**SELinux**|Enforcing|X|-|X|
-|**Speakerphone**|Working|Working|-|Working|Working|
+|**SELinux**|Enforcing|X|-|X|-|Enforcing|
+|**Speakerphone**|Working|Working|-|Working|Working|Working|
 |**Security**|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
-|**PureBlack Theme**|Yes|Yes|-|Yes|Yes|
+|**PureBlack Theme**|Yes|Yes|-|Yes|Yes|Yes
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|
 |**Developer**|Lynix&KrutosX|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
 |**Android**|13|13|13|13|13|13|13|13|13|13|
