@@ -39,7 +39,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**SELinux**|X|X|X|X|X|X|X|-|X|X|X|X|X|X|Enforcing|Enforcing|**SELinux**|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|-|Working|Working|Working|X|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|-|June 2023|June 2023|July 2023|June 2023|June 2023|June 2023|June 2023|June 2023|**Security**|
-|**PureBlack Theme**|||Yes|X|X|Yes|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
+|**PureBlack Theme**|Yes|X|Yes|X|X|Yes|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
 |**Developer**|AndyYan|Harvey186|AndyYan|Ponces|Google|MisterZtr|Iceows|ChonDoe|Ahnet|Nazim|Phhusson|KoysX|Harvey186|Nazim|Ponces|xiaoleGun|**Developer**|
 |**Android**|13.1|13.1|13.1|13.1|14|13.1|13.1|13|13.1|13.1|13.1|13.1|13|13.1|13.1|13.1|**Android**|
