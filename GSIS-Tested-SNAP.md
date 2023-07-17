@@ -21,7 +21,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
 
-**Android 13 & 14**
+**Android GSIS**
 
 **July 2023**
 |**GSI NAME**|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|SuperiorOS (BROKEN)|YAAP|crDroid|AOSP|AlphaDroid (BROKEN)|ArrowOS|EvolutionX|MikuUI|**GSI NAME**|		
