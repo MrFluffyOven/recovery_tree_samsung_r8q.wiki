@@ -68,12 +68,12 @@ Update: July 17: Only Working GSIS Listed.
 |**TrebleMenu**|Unavailable|Available|Available|Available|Unavailable
 |**SELinux**|
 |**Speakerphone**|Working|Working|Working|Working|Working|
-|**Security**|April 2023|March 2023|Feb 2023|Feb 2023||Augest 2022|
+|**Security**|April 2023|March 2023|Feb 2023|Feb 2023|Augest 2022|
 |**PureBlack Theme**|X|Yes|Yes|Yes|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|
 |**Developer**|Google|Nazim|Nazim|TheAttila|Google|
 |**Android**|13|13|13|12.1|13|
-|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|24th Feb|15th(Aug 2022)|
+|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|24th Feb|15th Feb|
 |**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
 
 
