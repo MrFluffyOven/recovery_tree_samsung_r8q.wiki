@@ -53,7 +53,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **May-June (Currently Working on)**
 |**GSI NAME**|Project Elixir|LineageOS20 TD|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working|-|Working|Working|Working|-|X|Working|-|
+|**Bluetooth**|Working|Working|-|Working|Working|Working|Working|X|Working|-|
 |**Fingerprint**|Working|Working|-|Working|X|Working|Working|Working|Working|Working|-|
 |**Gapps**|Working|Working|-|Working|Working|Working|Working|Working|Certification Error|-|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|
