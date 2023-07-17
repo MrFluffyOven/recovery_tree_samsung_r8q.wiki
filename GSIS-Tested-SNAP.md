@@ -47,9 +47,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Download**|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230716-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230715-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.07.13-plus/PixelExperience_Plus_arm64-ab-13.0-20230713-UNOFFICIAL.img.xz)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/ChonDoit/treble_superior_patches/releases)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230708/YAAP-UNOFFICIAL-20230707-arm64-bgN.img.xz)|[Link](https://github.com/naz664/crDroid_gsi/releases/download/v2023.07.07/crDroid-9.6-arm64_bgN-Unofficial.img.xz)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20230706/system-td-arm64-ab-vanilla.img.xz)|[Link](https://github.com/KoysX/treble_alpha_gsi/releases)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.07.02/evolution_arm64-ab-7.9.4-unofficial-20230702.img.xz)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.17.2/MikuUI-TDA-0.17.2-arm64-ab-gapps-20230701-UNOFFICIAL.zip)|**Download**|
 
 
-
-
-
 **May - June**
 |**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -67,22 +64,22 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Release Day**|26th(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
 |**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)
 
+
 **Other**
 |**GSI NAME**|A13B|AncientOS|SparkOS|A13|	
 |:-:|:-:|:-:|:-:|:-:|
-|Bluetooth|X|Working|Working|X|
-|Gapps|Working|Working|Working|Working|
-|TrebleMenu|Unavailable|Available|Available|Unavailable
-|SELinux|
-|Speakerphone|Working|Working|Working|Working|
-|Security|April 2023|March 2023|Feb 2023|Augest 2022|
-|PureBlack Theme|X|Yes|Yes|X|
-|voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
-|Developer|Google|Nazim|Nazim|Google|
-|Android|13|13|13|13|
-|Release Day|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
-|Download|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
-
+|**Bluetooth**|X|Working|Working|X|
+|**Gapps**|Working|Working|Working|Working|
+|**TrebleMenu**|Unavailable|Available|Available|Unavailable
+|**SELinux**|
+|**Speakerphone**|Working|Working|Working|Working|
+|**Security**|April 2023|March 2023|Feb 2023|Augest 2022|
+|**PureBlack Theme**|X|Yes|Yes|X|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|
+|**Developer**|Google|Nazim|Nazim|Google|
+|**Android**|13|13|13|13|
+|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
+|**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
 
 
 **Android 11 - 12**
