@@ -20,12 +20,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
-**Android 14**
-|Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|July 11|Pixel 14 Beta 4|Not Working|[Download](https://sourceforge.net/projects/nippongsi/files/Pixel%20-%20Pixel-14.0-4a5G-Beta4%20-%20YMTGC89JO7/Pixel-14.0-4a5G-Beta4-AB-14-20230711-nipponGSI.img.gz)|MrFluffyOven|Kernel Panic|July 2023|Pixel 4a Port, One off Experiment|Experiment Only|Yes|
-|15 June|Pixel 14 Beta 3.1|Working with Bugs|[Download](https://sourceforge.net/projects/nippongsi/files/Pixel%20-%20Pixel-14.0-Beta3.1-phh%20-%20HAG5AZVFOZ/Pixel-14.0-Beta3.1-phh-AB-14-20230615-nipponGSI.img.gz/download)|MrFluffyOven|Treble Setting Req,  Developer Options menu Closes, Camera Cutout in the wrong location|May 2023|Pixel 4a Port, one off Experiment|Experiment Only|Yes|
-
 
 **Android 13 & 14**
 
