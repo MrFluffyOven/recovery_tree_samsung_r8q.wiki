@@ -19,52 +19,6 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
-
-**Android 13 & 14**
-
-
-
-
-
-
-
-
-
-
-**May - June 2023**
-|**GSI NAME**|Project Elixir|LineageOS20 TD|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working|-|Working|Working|-|-|-|Working|-|
-|**Fingerprint**|Working|Working|-|Working|X|X|-|Working|Working|-|
-|**Gapps**|Working|Working|-|Working|Working|-|-|Working|Working|-|
-|**TrebleMenu**|Available|Available|Available|Available|Available|**Available**|Available|Available|Available|Available|
-|**SELinux**|Enforcing|
-|**Speakerphone**|Working|
-|**Security**|June 2023|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
-|**PureBlack Theme**|Yes|Yes|
-|**voLTE**|X|X|X|X|X|X|X|X|X|X|
-|**Developer**|Lynix&KrutosX|AndyYan|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
-|**Android**|13|13|13|13|13|13|13|13|13|13|
-|**Release Day**|26th(June)|22nd(June)|21st(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230622-UNOFFICIAL-arm64_bgN.img.xz/download)|
-
-
-**Other**
-|**GSI NAME**|A13B|AncientOS|SparkOS|A13|	
-|:-:|:-:|:-:|:-:|:-:|
-|Bluetooth|Not Working|Working|Working|Not Working|
-|Gapps|Working|Working|Working|Working|
-|TrebleMenu|Unavailable|Available|Available|Unavailable
-|SELinux|
-|Speakerphone|
-|Security|April 2023|March 2023|Feb 2023|Augest 2022|
-|PureBlack Theme|
-|voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
-|Developer|Google|Nazim|Nazim|Google|
-|Android|13|13|13|13|
-|Release Day|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
-
-
 **Android 11 - 12**
 |Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
