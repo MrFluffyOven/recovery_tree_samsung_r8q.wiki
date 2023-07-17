@@ -61,32 +61,21 @@ Update: July 17: Only Working GSIS Listed.
 
 
 **Other**
-|**GSI NAME**|A13B|AncientOS|SparkOS|A13|	
-|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|Working|Working|X|
-|**Gapps**|Working|Working|Working|Working|
-|**TrebleMenu**|Unavailable|Available|Available|Unavailable
+|**GSI NAME**|A13B|AncientOS|SparkOS|FluidOS|A13|	
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|X|Working|Working|Working|X|
+|**Gapps**|Working|Working|Working|Working|Working|
+|**TrebleMenu**|Unavailable|Available|Available|Available|Unavailable
 |**SELinux**|
-|**Speakerphone**|Working|Working|Working|Working|
-|**Security**|April 2023|March 2023|Feb 2023|Augest 2022|
-|**PureBlack Theme**|X|Yes|Yes|X|
+|**Speakerphone**|Working|Working|Working|Working|Working|
+|**Security**|April 2023|March 2023|Feb 2023|Feb 2023||Augest 2022|
+|**PureBlack Theme**|X|Yes|Yes|Yes|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|
-|**Developer**|Google|Nazim|Nazim|Google|
+|**Developer**|Google|Nazim|Nazim|-|Google|
 |**Android**|13|13|13|13|
-|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
-|**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
+|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|24th Feb|15th(Aug 2022)|
+|**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
 
-
-**Android 11 - 12**
-|Updated|Image|Working?|Links|Tested By|Bugs|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|07 July|AOSP 12|Cant be flashed|[Downloads](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|MrFluffyOven|Cant be Flashed|July 2023|Frequent|Yes|No|-|
-|06 July|AOSP 11|Stuck on Android Boot Screen|[Download](https://ci.android.com/builds/branches/aosp-android11-gsi/grid?)|MrFluffyOven|Boot Failure|July 2023|Frequent|Yes|No|
-|18 June|LeOS (19.1)|Incompatible| [Downloads](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp) / [Telegram](https://t.me/LeOS_Support)|Incompatible|Incompatible|June 2023|Frequent|Yes|No, Not Flashable|
-|11 June|LineageOS 19.1|Fully Functional|[XDA](https://forum.xda-developers.com/t/gsi-12-lineageos-19-x-gsi-a64b-64b.4358041/)/[Download](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/)|MrFluffyOven|Boots|June 2023|Frequent|Yes|Yes|
-|09 Jun|LineageOS 18.1|Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/LineageOS/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Frequent|Yes|Unknown|
-|09 Jun|Pixel Experience 12 |Not Working| [Download](https://sourceforge.net/projects/meowice-gsi/files/Pixel%20Experience%2012/) / [Telegram](https://t.me/meowicegsi)|MrFluffyOven|Wont Boot|Jun 2023|Unknown|Unknown|Yes|
-|24 Feb|FluidOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|Feb 2023|Slow|Unknown|Yes|
 
 
 <br>
