@@ -70,27 +70,19 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 **Other**
 |**GSI NAME**|A13B|AncientOS|SparkOS|A13|	
 |:-:|:-:|:-:|:-:|:-:|
-|Bluetooth|Not Working|Working|Working|Not Working|
+|Bluetooth|X|Working|Working|X|
 |Gapps|Working|Working|Working|Working|
 |TrebleMenu|Unavailable|Available|Available|Unavailable
 |SELinux|
-|Speakerphone|
+|Speakerphone|Working|Working|Working|Working|
 |Security|April 2023|March 2023|Feb 2023|Augest 2022|
-|PureBlack Theme|
+|PureBlack Theme|X|Yes|Yes|X|
 |voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
 |Developer|Google|Nazim|Nazim|Google|
 |Android|13|13|13|13|
 |Release Day|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
-|Download|
+|Download|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
 
-
-**May and Before**		
-|Updated|Image|Working?|Links|Tested By|Boots?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|20 Apr|Stock Android 13 (Beta)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|MrFluffyOven|Boots|Apr 2023|Quaterly|Yes|Yes|Working|-|-|Broken|
-|25 Mar|AncientOS|Fully Functional|[Download](https://ancientrom.xyz/download) / [Pling](https://www.pling.com/p/1766574/) / [Telegram](https://t.me/naz_dev)|MrFluffyOven|Boots|March 2023|Slow|Unknown|Yes|Working|
-|20 Mar|SparkOS|Fully Functional|[Telegram](https://t.me/naz_dev) / [Download](https://github.com/naz664/SparkOS_gsi/releases)|MrFluffyOven|Boots|Feb 2023|Slow|Naz is busy, Update Confirmed|Yes|
-|15 Aug 2022|Stock Android 13 (Stable)|Partially|[Download](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|MrFluffyOven|Boots|Aug 2023|Quaterly|Yes|Yes|Works|-|-|Broken
 
 
 **Android 11 - 12**
