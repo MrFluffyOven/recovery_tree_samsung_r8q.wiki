@@ -67,6 +67,21 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 |**Release Day**|26th(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
 |**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)
 
+**Other**
+|**GSI NAME**|A13B|AncientOS|SparkOS|A13|	
+|:-:|:-:|:-:|:-:|:-:|
+|Bluetooth|Not Working|Working|Working|Not Working|
+|Gapps|Working|Working|Working|Working|
+|TrebleMenu|Unavailable|Available|Available|Unavailable
+|SELinux|
+|Speakerphone|
+|Security|April 2023|March 2023|Feb 2023|Augest 2022|
+|PureBlack Theme|
+|voLTE|X|X|X|X|X|X|X|X|X|X|X|X|
+|Developer|Google|Nazim|Nazim|Google|
+|Android|13|13|13|13|
+|Release Day|20th(Apr)|25th(Mar)|20th(Mar)|15th (Aug 2022)|
+|Download|
 
 
 **May and Before**		
