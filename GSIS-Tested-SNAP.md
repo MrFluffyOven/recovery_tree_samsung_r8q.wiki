@@ -32,7 +32,7 @@ Update: July 17: Only Working GSIS Listed.
 |**Gapps**||Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Working|Not Included|Working|Working|Working|**Gapps**|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|Available|Available|Available|**TrebleMenu**|
 |**SELinux**||X|X|X|X|X|X|X|X|X|X|X|X|Enforcing|Enforcing|**SELinux**|
-|**Speakerphone**||Working|Working|Working|Working|Working|Working|Working|Working|-|Working|Working|Working|Working|Working|Working|**Speakerphone**|
+|**Speakerphone**||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|June 2023|July 2023|June 2023|June 2023|June 2023|**Security**|
 |**PureBlack Theme**||Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
