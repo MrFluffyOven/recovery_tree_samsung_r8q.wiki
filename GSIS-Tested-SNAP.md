@@ -27,7 +27,7 @@ Update: July 17: Only Working GSIS Listed.
 **July 2023**
 |**GSI NAME**|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|crDroid|AOSP|ArrowOS|EvolutionX|MikuUI|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|||Working|Working|Working|Working|X|Working|Working|Working|X|X|Working|Working|Working|**Bluetooth**|
+|**Bluetooth**||Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|Working|Working|Working|**Bluetooth**|
 |**Fingerprint**||Working|Working|Working|X|Working|X|X|Working|Working|Working|X|Working|Working|Working|**Fingerprint**|
 |**Gapps**||Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Working|Not Included|Working|Working|Working|**Gapps**|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|Available|Available|Available|**TrebleMenu**|
