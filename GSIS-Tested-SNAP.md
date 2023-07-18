@@ -68,7 +68,7 @@ Update: July 17: Only Working GSIS Listed.
 |**TrebleMenu**|Unavailable|Available|Available|Available|Unavailable
 |**SELinux**|
 |**Speakerphone**|Working|Working|Working|Working|Working|
-|**Security**|April 2023|March 2023|Feb 2023|Feb 2023|Augest 2022|
+|**Security**|April 2023|March 2023|Feb 2023|Feb 2023|Aug 2022|
 |**PureBlack Theme**|X|Yes|Yes|Yes|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|
 |**Developer**|Google|Nazim|Nazim|TheAttila|Google|
