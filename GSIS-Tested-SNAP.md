@@ -43,21 +43,21 @@ Update: July 17: Only Working GSIS Listed.
 
 
 **May - June**
-|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|LeafOS|PixelExtended|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|X|Working|Working|Working|Working|X|Working|X|
-|**Fingerprint**|Working|Working|X|X|Working|Working|Working|Working|Working|
-|**Gapps**|Working|X|Working|Working|Working|Working|Working|Certification Error|Working|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|
-|**SELinux**|Enforcing|Enforcing|X|X|Enforcing|Enforcing|Enforcing|X|X|
-|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|
-|**Security**|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|May 2023|
-|**PureBlack Theme**|Yes|Yes|Yes|Yes|Yes|Yes|Yes|X|Yes|
-|**voLTE**|X|X|X|X|X|X|X|X|X|
-|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|Linux4|TheAttila|
-|**Android**|13|13|13|13|13|13|13|13|13|
-|**Release Day**|26th(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|10th(May)|6th(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)
+|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|Derpfest|PixelExtended|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|X|Working|Working|Working|Working|X|X|
+|**Fingerprint**|Working|Working|X|X|Working|Working|Working|Working|
+|**Gapps**|Working|X|Working|Working|Working|Working|Working|Working|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|
+|**SELinux**|Enforcing|Enforcing|X|X|Enforcing|Enforcing|Enforcing|X|
+|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|
+|**Security**|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|May 2023|May 2023|
+|**PureBlack Theme**|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|
+|**voLTE**|X|X|X|X|X|X|X|X|
+|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|TheAttila|TheAttila|
+|**Android**|13|13|13|13|13|13|13|13|
+|**Release Day**|26th(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|17th(May)|6th(May)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/06052023/PixelExtended-5.8-arm64_bgN-Fix-UNOFFICIAL.img.xz/download)
 
 
 **Other**
