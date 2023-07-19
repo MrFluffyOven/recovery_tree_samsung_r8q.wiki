@@ -66,7 +66,7 @@ Update: July 17: Only Working GSIS Listed.
 |**Bluetooth**|X|Working|Working|Working|X|
 |**Gapps**|Working|Working|Working|Working|Working|
 |**TrebleMenu**|Unavailable|Available|Available|Available|Unavailable
-|**SELinux**|
+|**SELinux**|X|Enforcing|X|Enforcing|X|
 |**Speakerphone**|Working|Working|Working|Working|Working|
 |**Security**|April 2023|March 2023|Feb 2023|Feb 2023|Aug 2022|
 |**PureBlack Theme**|X|Yes|Yes|Yes|X|
