@@ -28,7 +28,7 @@ Update: July 17: Only Working GSIS Listed.
 |**GSI NAME**|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|crDroid|AOSP|ArrowOS|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|Working|**Bluetooth**|
-|**Fingerprint**||Working|Working||X|Working|Working|Working|X|Working|X|X|Working|Working|Working|X|Working|**Fingerprint**|
+|**Fingerprint**||Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|Working|X|Working|**Fingerprint**|
 |**Gapps**||Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|Available|**TrebleMenu**|
 |**SELinux**||Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
