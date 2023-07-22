@@ -85,6 +85,25 @@ Update: July 17: Only Working GSIS Listed.
 
 **Android 13 (Discontinued)**
 
+
+**Other**
+|**GSI NAME**|Derpfest|-|-|-|-|	
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|X|
+|**Gapps**|Working|
+|**TrebleMenu**|Available|
+|**SELinux**
+|**Speakerphone**|Working|
+|**Security**|May 2023|
+|**PureBlack Theme**||
+|**voLTE**|X|
+|**Developer**|TheAttila|
+|**Android**|13|
+|**Release Day**|17th May|
+|**Download**|
+
+
+
 |Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |24 May|PixelOS|Fully Functional|[Download](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|MrFluffyOven|Boots|May 2023|X|No|Yes|Broken|
