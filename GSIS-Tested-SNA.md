@@ -91,7 +91,7 @@ Update: July 17: Only Working GSIS Listed.
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|-|X|
 |**Gapps**|Working|Working|
-|**TrebleMenu**Available|Available|
+|**TrebleMenu**|Available|Available|
 |**SELinux**|-|Enforcing|
 |**Speakerphone**|Working|Working|
 |**Security**|May 2023|May 2023|
