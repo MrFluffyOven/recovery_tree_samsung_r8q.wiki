@@ -87,26 +87,25 @@ Update: July 17: Only Working GSIS Listed.
 
 
 **Other**
-|**GSI NAME**|PixelOS|Derpfest|-|-|-|	
+|**GSI NAME**|PixelOS|Derpfest|LMODroid|-|-|	
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|-|X|
-|**Gapps**|Working|Working|
-|**TrebleMenu**|Available|Available|
-|**SELinux**|-|Enforcing|
-|**Speakerphone**|Working|Working|
-|**Security**|May 2023|May 2023|
-|**PureBlack Theme**|Yes|Yes|
-|**voLTE**|X|X|
-|**Developer**|TheAttila|TheAttila|
-|**Android**|13|13|
-|**Release Day**|24th May|17th May|
-|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|
+|**Bluetooth**|-|X|-|
+|**Gapps**|Working|Working|X|
+|**TrebleMenu**|Available|Available|Available|
+|**SELinux**|-|Enforcing|-|
+|**Speakerphone**|Working|Working|Working|
+|**Security**|May 2023|May 2023|May 2023|
+|**PureBlack Theme**|Yes|Yes|X|
+|**voLTE**|X|X|X|
+|**Developer**|TheAttila|TheAttila|Lynix|
+|**Android**|13|13|13|
+|**Release Day**|24th May|17th May|13th May|
+|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid)
 
 
 
 |Updated|Image|Working?|Links|Tested By|Booting?|Security|Updated Frequently?|Still Supported|Gapps?|Fingerprint|SELinux|Speakerphone|Bluetooth|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|13 May|LMODroid|Fully Functional|[Download](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid) / [Telegram](https://t.me/lynixsuddenlypineapples/)|MrFluffyOven|Boots|May 2023|X|No|No|
 |18 Mar|VoltageOS|Fully Functional|[Download](https://github.com/Soli666/VoltageOS-GSI/releases) |MrFluffyOven|Boots|Feb 2023|X|No|No|
 |24 Feb|ProjectBlaze|Fully Functional|[Download](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|MrFluffyOven|Boots|Feb 2023|X|No|Yes||||Fully Functional|[Telegram](https://t.me/elranchodecornelio) / [Download](https://github.com/ChonDoit/treble_cherishos_patches/releases)|MrFluffyOven|Boots|Feb 2023|X|No|Yes|
 |20 Jan|RiceDroid|Fully Functional|[Telegram](https://t.me/lynixgsi/) / [Downloads](https://sourceforge.net/projects/lynixgsiprojects/files/A13/RiceDroid/)|MrFluffyOven|Boots|Jan 2023|X|No|Yes|
