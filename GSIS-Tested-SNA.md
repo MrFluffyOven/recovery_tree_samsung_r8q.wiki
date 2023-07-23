@@ -87,20 +87,20 @@ Update: July 17: Only Working GSIS Listed.
 
 
 **Other**
-|**GSI NAME**|Derpfest|-|-|-|-|	
+|**GSI NAME**|PixelOS|Derpfest|-|-|-|	
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|
-|**Gapps**|Working|
-|**TrebleMenu**|Available|
-|**SELinux**|Enforcing|
-|**Speakerphone**|Working|
-|**Security**|May 2023|
-|**PureBlack Theme**|Yes|
-|**voLTE**|X|
-|**Developer**|TheAttila|
-|**Android**|13|
-|**Release Day**|17th May|
-|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)
+|**Bluetooth**|-|X|
+|**Gapps**|Working|Working|
+|**TrebleMenu**Available|Available|
+|**SELinux**|-|Enforcing|
+|**Speakerphone**|Working|Working|
+|**Security**|May 2023|May 2023|
+|**PureBlack Theme**|Yes|Yes|
+|**voLTE**|X|X|
+|**Developer**|TheAttila|TheAttila|
+|**Android**|13|13|
+|**Release Day**|24th May|17th May|
+|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|
 
 
 
