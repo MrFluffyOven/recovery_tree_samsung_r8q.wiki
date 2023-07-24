@@ -26,6 +26,26 @@ Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be
 
 **Android GSIS**
 
+
+**Aug 2023**
+
+|**GSI NAME**|	
+|:-:|
+|**Bluetooth**|
+|**Gapps**|
+|**TrebleMenu**|
+|**SELinux**|
+|**Speakerphone**|
+|**Security**|
+|**PureBlack Theme**|
+|**voLTE**|
+|**Developer**|
+|**Android**|
+|**Release Day**|
+|**Download**|
+
+
+
 **July 2023**
 |**GSI NAME**|LeOS 19.1|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|AOSP|ArrowOS|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
