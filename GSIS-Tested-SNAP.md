@@ -21,6 +21,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
 Update: July 17: Only Working GSIS Listed.
+Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be removed from this Chart.
 
 **Android GSIS**
 
