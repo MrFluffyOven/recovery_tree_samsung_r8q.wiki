@@ -39,7 +39,7 @@ Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be
 |**Security**|
 |**PureBlack Theme**|
 |**voLTE**|
-|**Developer**|
+|**Maintainer**|
 |**Android**|
 |**Release Day**|
 |**Download**|
