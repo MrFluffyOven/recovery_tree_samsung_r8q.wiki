@@ -24,7 +24,7 @@ Update: July 17: Only Working GSIS Listed.
 
 Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be removed from this Chart.
 
-**Android GSIS**
+**Android GSIs**
 
 
 **Aug 2023**
