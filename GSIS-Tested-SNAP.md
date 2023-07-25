@@ -50,14 +50,14 @@ Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be
 |**GSI NAME**|HavocOS|LeOS 19.1|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|AOSP|ArrowOS|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
-|**Fingerprint**|||Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
-|**Gapps**||X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
-|**TrebleMenu**||Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
-|**SELinux**|||X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
-|**Speakerphone**||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
+|**Fingerprint**|Working||Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
+|**Gapps**|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
+|**SELinux**|X||X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
+|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
-|**PureBlack Theme**|||Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
-|**voLTE**||X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
+|**PureBlack Theme**|Yes||Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
 |**Developer**|TheAttila|Harvey186|Nazim|KoysX|Ponces|xiaoleGun|Linux4|AndyYan|AndyYan|Harvey186|AndyYan|Ponces|Google|MisterZtr|Iceows|Ahnet|Phhusson|Nazim|**Developer**|
 |**Android**|13.1|12.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|14|13.1|13.1|13.1|13.1|13.1|**Android**|
 |**Release Day**|25th|23rd|23rd|21st|18th|17th|17th|16th|15th|15th|15th|13th|10th|10th|9th|7th|6th|6th|**Release Day**|
