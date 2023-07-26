@@ -45,6 +45,7 @@ Update: July 25: In Aug, MrFluffyOven will only be testing New versions of GSI's
 |**Android**|
 |**Release Day**|
 |**Download**|
+|**Vanilla Download**|
 
 
 
