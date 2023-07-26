@@ -51,11 +51,11 @@ Update: July 25: In Aug, MrFluffyOven will only be testing New versions of GSI's
 **July 2023**
 |**GSI NAME**|ProjectBlaze|A12.1|HavocOS|LeOS 19.1|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|AOSP|ArrowOS|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||X|Working||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
-|**Fingerprint**|Working||Working||Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
+|**Bluetooth**||X|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
+|**Fingerprint**|Working||Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
 |**Gapps**|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
 |**TrebleMenu**|Available|Unavailable|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
-|**SELinux**|Enforcing||X||X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
+|**SELinux**|Enforcing|X|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
 |**PureBlack Theme**|Yes|X|Yes|X|Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
