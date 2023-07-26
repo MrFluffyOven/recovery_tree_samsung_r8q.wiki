@@ -28,6 +28,27 @@ Update: July 25: In Aug, MrFluffyOven will only be testing New versions of GSI's
 
 Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps links.
 
+**GSI Telegram Links:**
+
+[LeaOS](https://t.me/leaos_group)
+
+[Spark/Arrow/Ancient/crDroid](https://t.me/naz_dev)
+
+[TheAttila GSIs](https://t.me/the_gsis)
+
+[PixelExperiencePlus/EvolutionX](https://t.me/pixelexperiencegsi)
+
+[YAAP](https://t.me/ahnetgsi)
+
+[BiancaProject](https://t.me/shirayuki_plygrnd)
+
+[LeafOS](https://t.me/leaf's)
+
+[LeOS](https://t.me/LeOS_Support)
+
+[ProjectElixir](https://t.me/universalgsi)
+
+
 **Android GSIs**
 
 
