@@ -75,7 +75,7 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 |**Speakerphone**|Working|Working|Working|Working|Working|Working||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
 |**PureBlack Theme**|X|Yes|X|Yes|X|Yes||Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
-|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
+|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
 |**Developer**|Google|TheAttila|Google|TheAttila|Harvey186|Nazim|MisterZtr|KoysX|Ponces|xiaoleGun|Linux4|AndyYan|AndyYan|Harvey186|AndyYan|Ponces|Google|MisterZtr|Iceows|Ahnet|Phhusson|Nazim|**Developer**|
 |**Android**|13.1|13.1|12.1|13.1|12.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|14|13.1|13.1|13.1|13.1|13.1|**Android**|
 |**Release Day**|26th|26th|25th|25th|23rd|23rd|22nd|21st|18th|17th|17th|16th|15th|15th|15th|13th|10th|10th|9th|7th|6th|6th|**Release Day**|
