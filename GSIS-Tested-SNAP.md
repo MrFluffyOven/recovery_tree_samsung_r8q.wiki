@@ -65,21 +65,21 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 
 
 **July 2023**
-|**GSI NAME**|ProjectBlaze|A12.1|HavocOS|LeOS 19.1|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|AOSP|ArrowOS|**GSI NAME**|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||X|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
-|**Fingerprint**|Working||Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
-|**Gapps**|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
-|**TrebleMenu**|Available|Unavailable|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
-|**SELinux**|Enforcing|X|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
-|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
-|**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
-|**PureBlack Theme**|Yes|X|Yes|X|Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
+|**GSI NAME**|A13|ProjectBlaze|A12.1|HavocOS|LeOS 19.1|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|AOSP|ArrowOS|**GSI NAME**|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|X||X|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
+|**Fingerprint**|X|Working||Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
+|**Gapps**|X|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
+|**TrebleMenu**|Unavailable|Available|Unavailable|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
+|**SELinux**|X|Enforcing|X|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
+|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
+|**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
+|**PureBlack Theme**|X|Yes|X|Yes|X|Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
-|**Developer**|TheAttila|Google|TheAttila|Harvey186|Nazim|KoysX|Ponces|xiaoleGun|Linux4|AndyYan|AndyYan|Harvey186|AndyYan|Ponces|Google|MisterZtr|Iceows|Ahnet|Phhusson|Nazim|**Developer**|
-|**Android**|13.1|12.1|13.1|12.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|14|13.1|13.1|13.1|13.1|13.1|**Android**|
-|**Release Day**|26th|25th|25th|23rd|23rd|21st|18th|17th|17th|16th|15th|15th|15th|13th|10th|10th|9th|7th|6th|6th|**Release Day**|
-|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/ProjectBlaze/ProjectBlaze-v2.8-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|[Link](https://sourceforge.net/projects/thegsis/files/HavocOS/Havoc-OS-v6.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/crDroid_gsi/releases/download/v2023.07.23/crDroid-9.7-arm64_bgN-Unofficial.img.xz)|[Link](https://github.com/KoysX/treble_DerpFest_GSI/releases/download/2023.07.21/DerpFest-13-Community-Tango-arm64_bvN-gsi-20230721-Gapps.img.xz)|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.07.18/evolution_arm64-ab-7.9.5-unofficial-20230718.img.xz)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.18.0/MikuUI-TDA-0.18.0-arm64-ab-gapps-20230717-UNOFFICIAL.zip)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/20230717_0353/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230716-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/lineage-19.1-20230715-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230715-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.07.13-plus/PixelExperience_Plus_arm64-ab-13.0-20230713-UNOFFICIAL.img.xz)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230708/YAAP-UNOFFICIAL-20230707-arm64-bgN.img.xz)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20230706/system-td-arm64-ab-vanilla.img.xz)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|**Download**|
+|**Developer**|Google|TheAttila|Google|TheAttila|Harvey186|Nazim|KoysX|Ponces|xiaoleGun|Linux4|AndyYan|AndyYan|Harvey186|AndyYan|Ponces|Google|MisterZtr|Iceows|Ahnet|Phhusson|Nazim|**Developer**|
+|**Android**|13.1|13.1|12.1|13.1|12.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|14|13.1|13.1|13.1|13.1|13.1|**Android**|
+|**Release Day**|26th||26th|25th|25th|23rd|23rd|21st|18th|17th|17th|16th|15th|15th|15th|13th|10th|10th|9th|7th|6th|6th|**Release Day**|
+|**Download**|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://sourceforge.net/projects/thegsis/files/ProjectBlaze/ProjectBlaze-v2.8-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|[Link](https://sourceforge.net/projects/thegsis/files/HavocOS/Havoc-OS-v6.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/crDroid_gsi/releases/download/v2023.07.23/crDroid-9.7-arm64_bgN-Unofficial.img.xz)|[Link](https://github.com/KoysX/treble_DerpFest_GSI/releases/download/2023.07.21/DerpFest-13-Community-Tango-arm64_bvN-gsi-20230721-Gapps.img.xz)|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.07.18/evolution_arm64-ab-7.9.5-unofficial-20230718.img.xz)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.18.0/MikuUI-TDA-0.18.0-arm64-ab-gapps-20230717-UNOFFICIAL.zip)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/20230717_0353/)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230716-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/lineage-19.1-20230715-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230715-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.07.13-plus/PixelExperience_Plus_arm64-ab-13.0-20230713-UNOFFICIAL.img.xz)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230708/YAAP-UNOFFICIAL-20230707-arm64-bgN.img.xz)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20230706/system-td-arm64-ab-vanilla.img.xz)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|**Download**|
 
 
 **May - June**
@@ -101,20 +101,20 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 
 
 **Other**
-|**GSI NAME**|A13B|AncientOS|SparkOS|FluidOS|A13|	
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|Working|Working|Working|X|
-|**Gapps**|Working|Working|Working|Working|Working|
-|**TrebleMenu**|Unavailable|Available|Available|Available|Unavailable
-|**SELinux**|X|Enforcing|X|Enforcing|X|
-|**Speakerphone**|Working|Working|Working|Working|Working|
-|**Security**|April 2023|March 2023|Feb 2023|Feb 2023|Aug 2022|
-|**PureBlack Theme**|X|Yes|Yes|Yes|X|
-|**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|
-|**Developer**|Google|Nazim|Nazim|TheAttila|Google|
-|**Android**|13|13|13|12.1|13|
-|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|24th Feb|15th Feb|
-|**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-TP1A.220624.014-8819323-8a77fef1.zip)|
+|**GSI NAME**|A13B|AncientOS|SparkOS|FluidOS|	
+|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|X|Working|Working|Working|
+|**Gapps**|Working|Working|Working|Working|
+|**TrebleMenu**|Unavailable|Available|Available|Available|
+|**SELinux**|X|Enforcing|X|Enforcing|
+|**Speakerphone**|Working|Working|Working|Working|
+|**Security**|April 2023|March 2023|Feb 2023|Feb 2023|
+|**PureBlack Theme**|X|Yes|Yes|Yes|
+|**voLTE**|X|X|X|X|
+|**Developer**|Google|Nazim|Nazim|TheAttila|
+|**Android**|13|13|13|12.1|
+|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|24th Feb|
+|**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|
 
 
 
