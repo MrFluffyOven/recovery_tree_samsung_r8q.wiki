@@ -26,6 +26,8 @@ Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be
 
 Update: July 25: In Aug, MrFluffyOven will only be testing New versions of GSI's that Previously had something not working, this does not include SELinux, All new GSI's if any, will be tested, All GSI'S Will be tested again in Dec.
 
+Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps links.
+
 **Android GSIs**
 
 
