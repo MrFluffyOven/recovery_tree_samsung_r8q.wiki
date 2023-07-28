@@ -67,8 +67,8 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 **July 2023**
 |**GSI NAME**|PixelExtended|A13|ProjectBlaze|A12.1|HavocOS|LeOS 19.1|crDroid|DerpFest|EvolutionX|MikuUI|LeafOS|LineageOS TD|Lineage19.1|LeOS20|LineageOS Light|Pixel Experience Plus|A14 B4|PixelOS|LeaOS(LOS20)|YAAP|AOSP|ArrowOS|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|X|Working|X|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
-|**Fingerprint**|Working|X|Working|X|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
+|**Bluetooth**|Working|X|Working|X|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|Working|X|**Bluetooth**|
+|**Fingerprint**|Working|X|Working|X|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|Working|Working|**Fingerprint**|
 |**Gapps**|Working|X|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
 |**TrebleMenu**|Available|Unavailable|Available|Unavailable|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
 |**SELinux**|X|X|Enforcing|X|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
