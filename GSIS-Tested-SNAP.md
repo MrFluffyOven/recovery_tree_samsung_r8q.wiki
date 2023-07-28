@@ -69,7 +69,7 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|X|Working|X|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|X|**Bluetooth**|
 |**Fingerprint**|Working|X|Working|X|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|X|Working|**Fingerprint**|
-|**Gapps**|Working|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
+|**Gapps**|Working|X|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
 |**TrebleMenu**|Available|Unavailable|Available|Unavailable|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
 |**SELinux**|X|X|Enforcing|X|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
