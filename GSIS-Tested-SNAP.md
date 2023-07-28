@@ -72,7 +72,7 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 |**Gapps**|Working|X|Working|X|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Working|Not Included|Working|**Gapps**|
 |**TrebleMenu**|Available|Unavailable|Available|Unavailable|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Available|Available|**TrebleMenu**|
 |**SELinux**|X|X|Enforcing|X|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
-|**Speakerphone**|Working|Working|Working|Working|Working|Working||Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
+|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
 |**PureBlack Theme**|Yes|X|Yes|X|Yes|X|Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
