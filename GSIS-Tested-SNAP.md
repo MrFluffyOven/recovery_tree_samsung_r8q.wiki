@@ -30,6 +30,7 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 
 |**Telegram Links**|	
 |:-:|
+|[Phhusson AOSP](https://t.me/phhtreble)|
 |[LeaOS](https://t.me/leaos_group)|
 |[Spark/Arrow/Ancient/crDroid](https://t.me/naz_dev)|
 |[TheAttila GSIs](https://t.me/the_gsis)|
