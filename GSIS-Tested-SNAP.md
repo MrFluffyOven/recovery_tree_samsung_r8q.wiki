@@ -16,6 +16,8 @@ voLTE will not work on the phones I'm hearing due to Samsungs implementation of 
 
 S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI below android 11 will not work, do not attempt to flash an android 10 or below GSI
 
+**People have contacted me asking about GSI's that aren't on this list, take a note that I've been updating PHH's GSI list and adding GSI's too it, I check the list daily for updates, as well as looking on maintainers GitHubs and Download pages, if it's not on this list, it doesn't boot on the S20FE Snap.**
+
 **Very Important Shout-out to TurboUI which although it's not a GSI, it's an amazing System to use More about that on [XDA](https://forum.xda-developers.com/t/turboui-rom-for-samsung-galaxy-s20fe.4561863/)/[Telegram](https://t.me/projectxs20fe)**
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
