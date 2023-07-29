@@ -62,6 +62,7 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 |**Release Day**|
 |**Download**|
 |**Vanilla Download**|
+|**MrFluffyOven Testing?**|
 
 
 
