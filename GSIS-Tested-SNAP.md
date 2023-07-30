@@ -89,38 +89,38 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 
 
 **May - June**
-|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|RisingOS|BananaDroid|Xtended|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|X|Working|Working|Working|Working|
-|**Fingerprint**|Working|Working|X|X|Working|Working|
-|**Gapps**|Working|X|Working|Working|Working|Working|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Available|
-|**SELinux**|Enforcing|Enforcing|X|X|Enforcing|Enforcing|
-|**Speakerphone**|Working|Working|Working|Working|Working|Working|
-|**Security**|June 2023|June 2023|June 2023|June 2023|May 2023|May 2023|
-|**PureBlack Theme**|Yes|Yes|Yes|Yes|Yes|Yes|
-|**voLTE**|X|X|X|X|X|X|X|X|
-|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|KoysX|TheAttila|TheAttila|
-|**Android**|13|13|13|13|13|13|13|13|
-|**Release Day**|26th(June)|21st(June)|16th(June)|11th(June)|27th(May)|21st(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/treble-risingos-gsi/files/2023.06.11/RisingOS-v1.1-Babylon-202306110823-arm64_bvN-CORE-COMMUNITY.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|
+|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|BananaDroid|Xtended|		
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|X|Working|Working|Working|
+|**Fingerprint**|Working|Working|X|Working|Working|
+|**Gapps**|Working|X|Working|Working|Working|
+|**TrebleMenu**|Available|Available|Available|Available|Available|
+|**SELinux**|Enforcing|Enforcing|X|Enforcing|Enforcing|
+|**Speakerphone**|Working|Working|Working|Working|Working|
+|**Security**|June 2023|June 2023|June 2023|May 2023|May 2023|
+|**PureBlack Theme**|Yes|Yes|Yes|Yes|Yes|
+|**voLTE**|X|X|X|X|X|X|X|
+|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|TheAttila|TheAttila|
+|**Android**|13|13|13|13|13|13|13|
+|**Release Day**|26th(June)|21st(June)|16th(June)|27th(May)|21st(May)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|
 
 
 **Other**
-|**GSI NAME**|A13B|AncientOS|SparkOS|FluidOS|	
-|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|Working|Working|Working|
-|**Gapps**|Working|Working|Working|Working|
-|**TrebleMenu**|Unavailable|Available|Available|Available|
-|**SELinux**|X|Enforcing|X|Enforcing|
-|**Speakerphone**|Working|Working|Working|Working|
-|**Security**|April 2023|March 2023|Feb 2023|Feb 2023|
-|**PureBlack Theme**|X|Yes|Yes|Yes|
-|**voLTE**|X|X|X|X|
-|**Developer**|Google|Nazim|Nazim|TheAttila|
-|**Android**|13|13|13|12.1|
-|**Release Day**|20th(Apr)|25th(Mar)|20th(Mar)|24th Feb|
-|**Download**|[Link](https://dl.google.com/developers/android/tm/images/gsi/gsi_gms_arm64-exp-T3B3.230413.003-9957835-c059e7b4.zip)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|
+|**GSI NAME**|AncientOS|SparkOS|FluidOS|	
+|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|Working|Working|
+|**Gapps**|Working|Working|Working|
+|**TrebleMenu**|Available|Available|Available|
+|**SELinux**|Enforcing|X|Enforcing|
+|**Speakerphone**|Working|Working|Working|
+|**Security**|March 2023|Feb 2023|Feb 2023|
+|**PureBlack Theme**|Yes|Yes|Yes|
+|**voLTE**|X|X|X|
+|**Developer**|Nazim|Nazim|TheAttila|
+|**Android**|13|13|12.1|
+|**Release Day**|25th(Mar)|20th(Mar)|24th Feb|
+|**Download**|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|[Link](https://sourceforge.net/projects/thegsis/files/FluidOS/FluidOS-arm64_bgN-UNOFFICIAL.img.xz/download)|
 
 
 
