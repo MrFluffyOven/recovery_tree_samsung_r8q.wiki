@@ -51,23 +51,23 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 
 **Aug 2023**
 
-|**GSI NAME**|A12|	
-|:-:|:-:|
-|**Bluetooth**|X|
-|**Fingerprint**|X|
-|**Gapps**|X|
-|**TrebleMenu**|Unavailible|
-|**SELinux**|X|
-|**Speakerphone**|Working|
-|**Security**|Aug 2023|
-|**PureBlack Theme**|X|
-|**voLTE**|X|
-|**Maintainer**|Google|
+|**GSI NAME**|A13|A12|	
+|:-:|:-:|:-:|
+|**Bluetooth**|X|X|
+|**Fingerprint**|X|X|
+|**Gapps**|X|X|
+|**TrebleMenu**|Unavailible|Unavailable|
+|**SELinux**|X|X|
+|**Speakerphone**|Working|Working|
+|**Security**|Aug 2023|Aug 2023|
+|**PureBlack Theme**|X|X|
+|**voLTE**|X|X|
+|**Maintainer**|Google|Google|
 |**Android**|12.1|
-|**Release Day**|1st
-|**Download**|X|
-|**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
-|**MrFluffyOven Testing?**|No, but Obvious|
+|**Release Day**|1st|1st|
+|**Download**|X|X|
+|**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
+|**MrFluffyOven Testing?**|No, but Obvious|No, but Obvious|
 
 
 
