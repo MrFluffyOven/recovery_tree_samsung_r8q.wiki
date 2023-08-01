@@ -56,7 +56,7 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 |**Bluetooth**|-|X|X|
 |**Fingerprint**|-|X|X|
 |**Gapps**|X|X|X|
-|**TrebleMenu**|Available|Unavailible|Unavailable|
+|**TrebleMenu**|Available|Unavailable|Unavailable|
 |**SELinux**|X|X|X|
 |**Speakerphone**|-|Working|Working|
 |**Security**|July 2023|Aug 2023|Aug 2023|
