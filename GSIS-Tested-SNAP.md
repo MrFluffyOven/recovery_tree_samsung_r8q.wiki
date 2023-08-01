@@ -63,7 +63,7 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 |**PureBlack Theme**|X|X|
 |**voLTE**|X|X|
 |**Maintainer**|Google|Google|
-|**Android**|12.1|
+|**Android**|13.1|12.1|
 |**Release Day**|1st|1st|
 |**Download**|X|X|
 |**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
