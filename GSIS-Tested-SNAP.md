@@ -67,7 +67,7 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 |**Release Day**|1st|1st|1st|
 |**Download**|X|X|X|
 |**Vanilla Download**|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
-|**MrFluffyOven Testing?**|No, not testing A12|No, but Obvious|No, but Obvious|
+|**MrFluffyOven Testing?**|No, July is stable|No, but Obvious|No, but Obvious|
 
 
 
