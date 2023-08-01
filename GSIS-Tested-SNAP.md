@@ -54,6 +54,7 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 |**GSI NAME**|A12|	
 |:-:|:-:|
 |**Bluetooth**|X|
+|**Fingerprint**|X|
 |**Gapps**|X|
 |**TrebleMenu**|Unavailible|
 |**SELinux**|X|
