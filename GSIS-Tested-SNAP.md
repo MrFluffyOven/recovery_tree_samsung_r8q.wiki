@@ -51,8 +51,8 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 
 **Aug 2023**
 
-|**GSI NAME**|	
-|:-:|
+|**GSI NAME**|A12|	
+|:-:|:-:|
 |**Bluetooth**|X|
 |**Gapps**|X|
 |**TrebleMenu**|Unavailible|
@@ -65,7 +65,7 @@ Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip t
 |**Android**|12.1|
 |**Release Day**|1st
 |**Download**|X|
-|**Vanilla Download**||[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
+|**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
 |**MrFluffyOven Testing?**|No, but Obvious|
 
 
