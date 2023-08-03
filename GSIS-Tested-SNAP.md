@@ -92,21 +92,21 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 
 **May - June**
-|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|BananaDroid|Xtended|		
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|X|Working|Working|Working|
-|**Fingerprint**|Working|Working|X|Working|Working|
-|**Gapps**|Working|X|Working|Working|Working|
-|**TrebleMenu**|Available|Available|Available|Available|Available|
-|**SELinux**|Enforcing|Enforcing|X|Enforcing|Enforcing|
-|**Speakerphone**|Working|Working|Working|Working|Working|
-|**Security**|June 2023|June 2023|June 2023|May 2023|May 2023|
-|**PureBlack Theme**|Yes|Yes|Yes|Yes|Yes|
-|**voLTE**|X|X|X|X|X|X|X|
-|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|TheAttila|TheAttila|
-|**Android**|13|13|13|13|13|13|13|
-|**Release Day**|26th(June)|21st(June)|16th(June)|27th(May)|21st(May)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|
+|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|		
+|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|X|Working|
+|**Fingerprint**|Working|Working|X|
+|**Gapps**|Working|X|Working|
+|**TrebleMenu**|Available|Available|Available|
+|**SELinux**|Enforcing|Enforcing|X|
+|**Speakerphone**|Working|Working|Working|
+|**Security**|June 2023|June 2023|June 2023|
+|**PureBlack Theme**|Yes|Yes|Yes|
+|**voLTE**|X|X|X|X|X|
+|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|
+|**Android**|13|13|13|13|13|
+|**Release Day**|26th(June)|21st(June)|16th(June)|
+|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|
 
 
 **Other**
@@ -144,7 +144,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|
 |**SELinux**|Enforcing|-|Enforcing|Enforcing|-|-|X|X|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|
-|**Security**May 2023|May 2023|May 2023|May 2023|May 2023|Feb 2023|Feb 2023|Feb 2023|
+|**Security**|May 2023|May 2023|May 2023|May 2023|May 2023|Feb 2023|Feb 2023|Feb 2023|
 |**PureBlack Theme**|Yes|Yes|Yes|Yes|X|-|Yes|Yes|
 |**voLTE**|X|X|X|X|X|X|
 |**Developer**|TheAttila|TheAttila|TheAttila|TheAttila|Lynix|Soli|j7b3y|Lynix|
