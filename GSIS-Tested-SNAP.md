@@ -32,7 +32,7 @@ Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps 
 
 Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip this step, wait till the device is loaded, pull down the quick settings bar, if it's not working reboot your device and it should be working!.
 
-Update: Aug 2: Ahnet, and TheAttila have announced they currently will not be doing any more GSIs, and Linux4 Is not planning to update LeafOS until Android 14 is out, I will keep this chart updated, but releases may be slow this month
+Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be doing any more GSIs, and Linux4 Is not planning to update LeafOS until Android 14 is out, I will keep this chart updated, but releases may be slow this month
 
 |**Telegram Links**|	
 |:-:|
