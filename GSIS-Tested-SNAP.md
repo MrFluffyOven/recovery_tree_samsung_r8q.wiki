@@ -26,8 +26,6 @@ Update: July 17: Only Working GSIS Listed.
 
 Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be removed from this Chart.
 
-Update: July 25: In Aug, MrFluffyOven will only be testing New versions of GSI's that Previously had something not working, this does not include SELinux, All new GSI's if any, will be tested, All GSI'S Will be tested again in Dec.
-
 Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps links.
 
 Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip this step, wait till the device is loaded, pull down the quick settings bar, if it's not working reboot your device and it should be working!.
