@@ -86,7 +86,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|June 2023|July 2023|June 2023|**Security**|
 |**PureBlack Theme**|Yes|Yes|Yes|Yes|X|Yes|Yes|Yes|X|X|Yes|Yes|X|Yes|X|X|Yes|Yes|Yes|Yes|Yes|**PureBlack Theme**|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|**voLTE**|
-|**AOD**|Yes|-|Yes|Yes|-|-|Yes|Yes|-|-|-|-|-|-|Yes|-|-|-|Yes|-|-|-|**AOD**|
+|**AOD**|Yes|-|Yes|Yes|-|-|Yes|Yes|-|-|-|-|-|-|Yes|-|-|-|Yes|-|-|**AOD**|
 |**Maintainer**|TheAttila|TheAttila|TheAttila|TheAttila|Harvey186|Nazim|KoysX|Ponces|xiaoleGun|Linux4|AndyYan|AndyYan|Harvey186|AndyYan|Ponces|Google|MisterZtr|Iceows|Ahnet|Phhusson|Nazim|**Maintainer**|
 |**Android**|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|14|13.1|13.1|13.1|13.1|13.1|**Android**|
 |**Release Day**|29th|28th|26th|25th|23rd|23rd|21st|18th|17th|17th|16th|15th|15th|15th|13th|10th|10th|9th|7th|6th|6th|**Release Day**|
