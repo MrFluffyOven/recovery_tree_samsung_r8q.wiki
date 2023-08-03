@@ -141,11 +141,11 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Bluetooth**|Working|-|Working|X|-|-|Working|Working|Working|
 |**Fingerprint**|Working|-|Working|
 |**Gapps**|Working|Working|Working|Working|X|-|Working|Working|Working|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|
-|**SELinux**|Enforcing|-|Enforcing|Enforcing|-|-|X|X|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|
+|**SELinux**|Enforcing|-|Enforcing|Enforcing|-|-|X|Enforcing|X|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|
 |**Security**|May 2023|May 2023|May 2023|May 2023|May 2023|Feb 2023|Feb 2023|Feb 2023|Jan 2023|
-|**PureBlack Theme**|Yes|Yes|Yes|Yes|X|-|Yes|Yes|
+|**PureBlack Theme**|Yes|Yes|Yes|Yes|X|-|Yes|Yes|Yes|
 |**voLTE**|X|X|X|X|X|X|X|
 |**Developer**|TheAttila|TheAttila|TheAttila|TheAttila|Lynix|Soli|j7b3y|TheAttila|Lynix|
 |**Android**|13|13|13|13|13|12.1|13|
