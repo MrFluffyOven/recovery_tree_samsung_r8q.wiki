@@ -146,8 +146,8 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|
 |**Security**|May 2023|May 2023|May 2023|May 2023|May 2023|Feb 2023|Feb 2023|Feb 2023|Jan 2023|
 |**PureBlack Theme**|Yes|Yes|Yes|Yes|X|-|Yes|Yes|Yes|
-|**voLTE**|X|X|X|X|X|X|X|
+|**voLTE**|X|X|X|X|X|X|X|X|X|
 |**Developer**|TheAttila|TheAttila|TheAttila|TheAttila|Lynix|Soli|j7b3y|TheAttila|Lynix|
-|**Android**|13|13|13|13|13|12.1|13|
+|**Android**|13|13|13|13|13|13|13|12.1|13|
 |**Release Day**|27th May|24th May|21st May|17th May|13th May|17th Mar|24th Feb|24th Feb|20th Jan|
 |**Download**|[Link](https://sourceforge.net/projects/thegsis/files/BananaDroid/27052023/BananaDroid-Tanduk-arm64_bgN-UNOFFICIAL.img.xz/)|[Link](https://sourceforge.net/projects/thegsis/files/PixelOS/24052023/PixelOS-13-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/Xtended/21052023/Xtended-XT-v7.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/DerpFest/17052023/DerpFest-13-Tango-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://github.com/ItsLynix/pineapple1/releases/tag/LMOdroid)|[Link](https://github.com/Soli666/VoltageOS-GSI/releases)|[Link](https://sourceforge.net/projects/any-artifact/files/GSI/ProjectBlaze/v2.5_230224/)|[Link](https://github.com/ChonDoit/treble_cherishos_patches/releases)|
