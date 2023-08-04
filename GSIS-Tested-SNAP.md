@@ -115,10 +115,10 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 <summary>Discontinued GSIs</summary>
 <br>
 
-**Android 13 (Discontinued)**
+**Android 12 & 13 (Discontinued)**
 
 
-**Other**
+**Jan - June 2023**
 |**GSI NAME**|BananaDroid|PixelOS|Xtended|Derpfest|LMODroid|VoltageOS|ProjectBlaze|FluidOS|RiceDroid|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|-|Working|X|-|-|Working|Working|Working|
