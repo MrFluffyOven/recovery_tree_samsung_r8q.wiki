@@ -68,7 +68,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Release Day**|2nd|1st|1st|
 |**Download**|X|X|X|
 |**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
-|**MrFluffyOven Testing?**|No, July is stable|No, but Obvious|No, but Obvious|
+|**MrFluffyOven Testing?**|No, but Obvious|No, July is stable|No, but Obvious|
 
 
 
