@@ -96,7 +96,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|X|Working|Working|Working|
 |**Fingerprint**|Working|Working|X|-|-|
-|**Gapps**|Working|X|Working|orking|Working|
+|**Gapps**|Working|X|Working|Working|Working|
 |**TrebleMenu**|Available|Available|Available|Available|Available|
 |**SELinux**|Enforcing|Enforcing|X|Enforcing|X|
 |**Speakerphone**|Working|Working|Working|Working|Working|
