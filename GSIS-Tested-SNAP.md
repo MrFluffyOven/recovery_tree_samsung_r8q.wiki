@@ -67,7 +67,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Android**|13.1|13.1|12.1|12.1|
 |**Release Day**|6th|2nd|1st|1st|
 |**Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
-|**Vanilla Download**||[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
+|**Vanilla Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bvN.img.xz)|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
 |**MrFluffyOven Testing?**|Yes|No, but Obvious|No, July is stable|No, but Obvious|
 
 
