@@ -65,7 +65,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**AOD**|-|-|-|
 |**Maintainer**|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|12.1|12.1|
-|**Release Day**|2nd|1st|1st|
+|**Release Day**|6th|2nd|1st|1st|
 |**Download**||X|X|X|
 |**Vanilla Download**||[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
 |**MrFluffyOven Testing?**|Yes|No, but Obvious|No, July is stable|No, but Obvious|
