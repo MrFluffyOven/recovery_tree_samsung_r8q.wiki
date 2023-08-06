@@ -92,21 +92,21 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 
 **Other**
-|**GSI NAME**|Project Elixir|BiancaProject|LeaOS:AOSP|AncientOS|SparkOS|		
+|**GSI NAME**|BiancaProject|LeaOS:AOSP|AncientOS|SparkOS|		
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|X|Working|Working|Working|
-|**Fingerprint**|Working|Working|X|-|-|
-|**Gapps**|Working|X|Working|Working|Working|
-|**TrebleMenu**|Available|Available|Available|Available|Available|
-|**SELinux**|Enforcing|Enforcing|X|Enforcing|X|
-|**Speakerphone**|Working|Working|Working|Working|Working|
-|**Security**|June 2023|June 2023|June 2023|March 2023|Feb 2023|
-|**PureBlack Theme**|Yes|Yes|Yes|Yes|Yes|
-|**voLTE**|X|X|X|X|X|X|X|
-|**Developer**|Lynix&KrutosX|ItzKaguya|Iceows|Nazim|Nazim|
-|**Android**|13|13|13|13|13|13|13|
-|**Release Day**|26th(June)|21st(June)|16th(June)|25th(Mar)|20th(Mar)|
-|**Download**|[Link](https://www.pling.com/p/1960767/)|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|
+|**Bluetooth**|X|Working|Working|Working|
+|**Fingerprint**|Working|X|-|-|
+|**Gapps**|X|Working|Working|Working|
+|**TrebleMenu**|Available|Available|Available|Available|
+|**SELinux**|Enforcing|X|Enforcing|X|
+|**Speakerphone**|Working|Working|Working|Working|
+|**Security**|June 2023|June 2023|March 2023|Feb 2023|
+|**PureBlack Theme**|Yes|Yes|Yes|Yes|
+|**voLTE**|X|X|X|X
+|**Developer**|ItzKaguya|Iceows|Nazim|Nazim|
+|**Android**|13|13|13|13|
+|**Release Day**|21st(June)|16th(June)|25th(Mar)|20th(Mar)|
+|**Download**|[Link](https://sourceforge.net/projects/itzkaguya-gsi/files/BiancaProject/)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/TrebleDroid-GSI/)|[Link](https://www.pling.com/p/1766574/)|[Link](https://github.com/naz664/SparkOS_gsi/releases)|
 
 
 
