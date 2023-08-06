@@ -73,7 +73,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 
 **July 2023**
-|**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|crDroid(*)|DerpFest(*)|EvolutionX(*)|MikuUI|LeafOS|LineageOS TD(*)|Lineage19.1|LeOS20|LineageOS Light(*)|Pixel Experience Plus|A14 B4|PixelOS(*)|LeaOS(LOS20)|YAAP|AOSP|ArrowOS(*)|**GSI NAME**|		
+|**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|crDroid(*)|DerpFest(*)|EvolutionX(*)|MikuUI|LeafOS|LineageOS TD(*)|Lineage19.1|LeOS20|LineageOS Light(*)|Pixel Experience Plus|A14 B4|PixelOS(*)|LeaOS(LOS20)|AOSP|ArrowOS(*)|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|**Bluetooth**|
 |**Fingerprint**|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|Working|**Fingerprint**|
