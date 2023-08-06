@@ -63,7 +63,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**PureBlack Theme**||Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|
 |**AOD**||Yes|-|-|-|
-|**Maintainer**||Ahnet|Google|Harvey186|Google|
+|**Maintainer**|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|13.1|12.1|12.1|
 |**Release Day**|6th|6th|2nd|1st|1st|
 |**Download**|[Link](https://www.pling.com/p/1960767/https%3A%2F%2Fprivate.projectelixiros.com%2Fthirteen%2Fgsi%2FProjectElixir_3.10_arm64_bgN-13.0-20230805-1655-OFFICIAL.img.xz)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
