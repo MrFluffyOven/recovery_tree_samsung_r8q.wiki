@@ -93,7 +93,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 **Other**
 |**GSI NAME**|BiancaProject|LeaOS:AOSP|AncientOS|SparkOS|		
-|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|X|Working|Working|Working|
 |**Fingerprint**|Working|X|-|-|
 |**Gapps**|X|Working|Working|Working|
