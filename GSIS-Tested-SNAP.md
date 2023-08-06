@@ -53,16 +53,16 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 |**GSI NAME**|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||X|-|X|
-|**Fingerprint**||X|-|X|
-|**Gapps**||X|X|X|
+|**Bluetooth**|Working|X|-|X|
+|**Fingerprint**|Working|X|-|X|
+|**Gapps**|Working|X|X|X|
 |**TrebleMenu**|Available|Unavailable|Available|Unavailable|
 |**SELinux**|X|X|X|X|
-|**Speakerphone**||Working|-|Working|
+|**Speakerphone**|Working|Working|-|Working|
 |**Security**|July 2023|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**||X|-|X|
+|**PureBlack Theme**|Yes|X|-|X|
 |**voLTE**|X|X|X|X|
-|**AOD**|-|-|-|
+|**AOD**|Yes|-|-|-|
 |**Maintainer**|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|12.1|12.1|
 |**Release Day**|6th|2nd|1st|1st|
