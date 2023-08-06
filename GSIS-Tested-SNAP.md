@@ -78,7 +78,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Bluetooth**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|**Bluetooth**|
 |**Fingerprint**|Working|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|Working|Working|X|Working|X|X|Working|Working|Working|**Fingerprint**|
 |**Gapps**|Working|Working|Working|Working|X|Working|Working|Working|Working|Certification Error|Working|Working|Incompatible|Cirtification Error|Working|Working|Working|Working|Not Included|Working|**Gapps**|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|**TrebleMenu**|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|Available|Available|Availible|**TrebleMenu**|
 |**SELinux**|X|X|Enforcing|X|X|X|Enforcing|Enforcing|Enforcing|X|X|X|X|X|X|X|X|X|X|X|**SELinux**|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
 |**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|-|July 2023|July 2023|July 2023|June 2023|July 2023|July 2023|July 2023|June 2023|**Security**|
