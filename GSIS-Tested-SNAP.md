@@ -51,24 +51,24 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 **Aug 2023**
 
-|**GSI NAME**|A13|LeOS 19.1|A12|	
-|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|-|X|
-|**Fingerprint**|X|-|X|
-|**Gapps**|X|X|X|
-|**TrebleMenu**|Unavailable|Available|Unavailable|
-|**SELinux**|X|X|X|
-|**Speakerphone**|Working|-|Working|
-|**Security**|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**|X|-|X|
-|**voLTE**|X|X|X|
+|**GSI NAME**|YAAP|A13|LeOS 19.1|A12|	
+|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**||X|-|X|
+|**Fingerprint**||X|-|X|
+|**Gapps**||X|X|X|
+|**TrebleMenu**|Available|Unavailable|Available|Unavailable|
+|**SELinux**|X|X|X|X|
+|**Speakerphone**||Working|-|Working|
+|**Security**|July 2023|Aug 2023|July 2023|Aug 2023|
+|**PureBlack Theme**||X|-|X|
+|**voLTE**|X|X|X|X|
 |**AOD**|-|-|-|
-|**Maintainer**|Google|Harvey186|Google|
-|**Android**|13.1|12.1|12.1|
+|**Maintainer**|Ahnet|Google|Harvey186|Google|
+|**Android**|13.1|13.1|12.1|12.1|
 |**Release Day**|2nd|1st|1st|
-|**Download**|X|X|X|
-|**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
-|**MrFluffyOven Testing?**|No, but Obvious|No, July is stable|No, but Obvious|
+|**Download**||X|X|X|
+|**Vanilla Download**||[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
+|**MrFluffyOven Testing?**|Yes|No, but Obvious|No, July is stable|No, but Obvious|
 
 
 
