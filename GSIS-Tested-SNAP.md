@@ -51,24 +51,24 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 
 **Aug 2023**
 
-|**GSI NAME**|YAAP|A13|LeOS 19.1|A12|	
-|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|X|-|X|
-|**Fingerprint**|Working|X|-|X|
-|**Gapps**|Working|X|X|X|
-|**TrebleMenu**|Available|Unavailable|Available|Unavailable|
-|**SELinux**|X|X|X|X|
-|**Speakerphone**|Working|Working|-|Working|
-|**Security**|July 2023|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**|Yes|X|-|X|
-|**voLTE**|X|X|X|X|
-|**AOD**|Yes|-|-|-|
-|**Maintainer**|Ahnet|Google|Harvey186|Google|
-|**Android**|13.1|13.1|12.1|12.1|
-|**Release Day**|6th|2nd|1st|1st|
-|**Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
-|**Vanilla Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bvN.img.xz)|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
-|**MrFluffyOven Testing?**|Yes|No, but Obvious|No, July is stable|No, but Obvious|
+|**GSI NAME**|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**||Working|X|-|X|
+|**Fingerprint**||Working|X|-|X|
+|**Gapps**||Working|X|X|X|
+|**TrebleMenu**||Available|Unavailable|Available|Unavailable|
+|**SELinux**||X|X|X|X|
+|**Speakerphone**||Working|Working|-|Working|
+|**Security**|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
+|**PureBlack Theme**||Yes|X|-|X|
+|**voLTE**|X|X|X|X|X|
+|**AOD**||Yes|-|-|-|
+|**Maintainer**||Ahnet|Google|Harvey186|Google|
+|**Android**|13.1|13.1|13.1|12.1|12.1|
+|**Release Day**|6th|6th|2nd|1st|1st|
+|**Download**|[Link](https://www.pling.com/p/1960767/https%3A%2F%2Fprivate.projectelixiros.com%2Fthirteen%2Fgsi%2FProjectElixir_3.10_arm64_bgN-13.0-20230805-1655-OFFICIAL.img.xz)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
+|**Vanilla Download**|X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bvN.img.xz)|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
+|**MrFluffyOven Testing?**|Yes|Yes|No, but Obvious|No, July is stable|No, but Obvious|
 
 
 
