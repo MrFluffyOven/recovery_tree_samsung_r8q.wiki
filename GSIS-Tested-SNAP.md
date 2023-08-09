@@ -60,7 +60,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**SELinux**||Enforcing|X|X|X|X|
 |**Speakerphone**||Working|Working|Working|-|Working|
 |**Security**|July 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**|Yes|Yes|X|-|X|
+|**PureBlack Theme**|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|
 |**AOD**||Yes|Yes|-|-|-|
 |**Maintainer**|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
