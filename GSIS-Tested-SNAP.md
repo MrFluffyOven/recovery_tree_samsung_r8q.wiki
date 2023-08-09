@@ -55,9 +55,9 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||Working|Working|X|-|X|
 |**Fingerprint**||Working|Working|X|-|X|
-|**Gapps**||Working|Working|X|X|X|
+|**Gapps**|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Unavailable|Available|Unavailable|
-|**SELinux**||Enforcing|X|X|X|X|
+|**SELinux**|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**||Working|Working|Working|-|Working|
 |**Security**|July 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|Yes|Yes|Yes|X|-|X|
