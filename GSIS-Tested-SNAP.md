@@ -59,7 +59,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**TrebleMenu**|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**||Working|Working|Working|-|Working|
-|**Security**|July 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
+|**Security**|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|
 |**AOD**||Yes|Yes|-|-|-|
