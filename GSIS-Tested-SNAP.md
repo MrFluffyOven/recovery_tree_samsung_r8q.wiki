@@ -58,11 +58,11 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**Gapps**|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|Enforcing|Enforcing|X|X|X|X|
-|**Speakerphone**||Working|Working|Working|-|Working|
+|**Speakerphone**|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|
-|**AOD**||Yes|Yes|-|-|-|
+|**AOD**|Yes|Yes|Yes|-|-|-|
 |**Maintainer**|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|13.1|13.1|12.1|12.1|
 |**Release Day**|9th|6th|6th|2nd|1st|1st|
