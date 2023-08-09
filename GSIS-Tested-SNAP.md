@@ -54,7 +54,7 @@ Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be do
 |**GSI NAME**|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||Working|Working|X|-|X|
-|**Fingerprint**||Working|Working|X|-|X|
+|**Fingerprint**|Working|Working|Working|X|-|X|
 |**Gapps**|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|Enforcing|Enforcing|X|X|X|X|
