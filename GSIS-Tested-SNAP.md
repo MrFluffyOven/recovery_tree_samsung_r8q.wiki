@@ -63,7 +63,7 @@ Update: Aug 12: Download links not working are being repaired!
 |**Speakerphone**|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|Yes|Yes|Yes|Yes|X|-|X|
-|**voLTE**||X|X|X|X|X|X|
+|**voLTE**|X|X|X|X|X|X|X|
 |**AOD**|X|Yes|Yes|Yes|-|-|-|
 |**Maintainer**|AndyYan|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|13.1|13.1|13.1|12.1|12.1|
