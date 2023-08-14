@@ -53,24 +53,24 @@ Update: Aug 12: Download links not working are being repaired!
 
 **Aug 2023**
 
-|**GSI NAME**|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working|Working|X|-|X|
-|**Fingerprint**|Working|Working|Working|X|-|X|
-|**Gapps**|Working|Working|Working|X|X|X|
-|**TrebleMenu**|Available|Available|Available|Unavailable|Available|Unavailable|
-|**SELinux**|Enforcing|Enforcing|X|X|X|X|
-|**Speakerphone**|Working|Working|Working|Working|-|Working|
-|**Security**|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**|Yes|Yes|Yes|X|-|X|
-|**voLTE**|X|X|X|X|X|X|
-|**AOD**|Yes|Yes|Yes|-|-|-|
-|**Maintainer**|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
-|**Android**|13.1|13.1|13.1|13.1|12.1|12.1|
-|**Release Day**|9th|6th|6th|2nd|1st|1st|
-|**Download**|[Link](https://github.com/KoysX/treble_DerpFest_GSI/releases/download/2023.08.10/DerpFest-13-Community-Tango-arm64_bvN-gsi-20230810-0823-Gapps.img.xz)|[Link](https://www.pling.com/p/1960767/)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
-|**Vanilla Download**|X|X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bvN.img.xz)|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
-|**MrFluffyOven Testing?**|Yes|Yes|Yes|No, but Obvious|No, July is stable|No, but Obvious|
+|**GSI NAME**|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**||Working|Working|Working|X|-|X|
+|**Fingerprint**||Working|Working|Working|X|-|X|
+|**Gapps**||Working|Working|Working|X|X|X|
+|**TrebleMenu**|Available|Available|Available|Available|Unavailable|Available|Unavailable|
+|**SELinux**|X|Enforcing|Enforcing|X|X|X|X|
+|**Speakerphone**|Working|Working|Working|Working|Working|-|Working|
+|**Security**|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
+|**PureBlack Theme**||Yes|Yes|Yes|X|-|X|
+|**voLTE**||X|X|X|X|X|X|
+|**AOD**||Yes|Yes|Yes|-|-|-|
+|**Maintainer**|AndyYan|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
+|**Android**|13.1|13.1|13.1|13.1|13.1|12.1|12.1|
+|**Release Day**|13th|9th|6th|6th|2nd|1st|1st|
+|**Download**||[Link](https://github.com/KoysX/treble_DerpFest_GSI/releases/download/2023.08.10/DerpFest-13-Community-Tango-arm64_bvN-gsi-20230810-0823-Gapps.img.xz)|[Link](https://www.pling.com/p/1960767/)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
+|**Vanilla Download**||X|X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bvN.img.xz)|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://ci.android.com/builds/branches/aosp-android12-gsi/grid?)|
+|**MrFluffyOven Testing?**|Yes|Yes|Yes|Yes|No, but Obvious|No, July is stable|No, but Obvious|
 
 
 
