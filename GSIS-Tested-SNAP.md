@@ -56,15 +56,15 @@ Update: Aug 12: Download links not working are being repaired!
 |**GSI NAME**|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||Working|Working|Working|X|-|X|
-|**Fingerprint**||Working|Working|Working|X|-|X|
-|**Gapps**||Working|Working|Working|X|X|X|
+|**Fingerprint**|X|Working|Working|Working|X|-|X|
+|**Gapps**|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|X|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**||Yes|Yes|Yes|X|-|X|
+|**PureBlack Theme**|Yes|Yes|Yes|Yes|X|-|X|
 |**voLTE**||X|X|X|X|X|X|
-|**AOD**||Yes|Yes|Yes|-|-|-|
+|**AOD**|X|Yes|Yes|Yes|-|-|-|
 |**Maintainer**|AndyYan|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|13.1|13.1|13.1|12.1|12.1|
 |**Release Day**|13th|9th|6th|6th|2nd|1st|1st|
