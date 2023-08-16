@@ -54,7 +54,7 @@ Update: Aug 12: Download links not working are being repaired!
 **Aug 2023**
 
 |**GSI NAME**|Lineage TD|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||X|Working|Working|Working|X|-|X|
 |**Fingerprint**||X|Working|Working|Working|X|-|X|
 |**Gapps**||Cert Error|Working|Working|Working|X|X|X|
