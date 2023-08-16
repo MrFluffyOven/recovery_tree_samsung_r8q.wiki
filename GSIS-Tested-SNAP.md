@@ -55,7 +55,7 @@ Update: Aug 12: Download links not working are being repaired!
 
 |**GSI NAME**|Lineage TD|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||X|Working|Working|Working|X|-|X|
+|**Bluetooth**|Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**|Working|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Available|Unavailable|Available|Unavailable|
