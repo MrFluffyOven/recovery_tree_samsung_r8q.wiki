@@ -58,7 +58,7 @@ Update: Aug 12: Download links not working are being repaired!
 |**Bluetooth**||Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**|Working|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**|Working|Working|Cert Error|Working|Working|Working|X|X|X|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|X|X|X|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
