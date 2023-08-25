@@ -55,7 +55,7 @@ Update: Aug 12: Download links not working are being repaired!
 
 |**GSI NAME**|YAAP|EvolutionOS|PixelOS|Pixel Experience +|crDroid|LineageOS TD|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||Working|||Working|Working|X|Working|Working|Working|X|-|X|
+|**Bluetooth**||Working|Working||Working|Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**||Working|X||Working|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**||Working|Working||Working|Working|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available||Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
