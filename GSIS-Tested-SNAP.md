@@ -59,7 +59,7 @@ Update: Aug 12: Download links not working are being repaired!
 |**Fingerprint**||Working|X||Working|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**||Working|Working||Working|Working|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available||Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
-|**SELinux**||Enforcing|||X|X|X|Enforcing|Enforcing|X|X|X|X|
+|**SELinux**||Enforcing|X||X|X|X|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**||Working|Working||Working|Working|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**||Yes|Yes||Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
