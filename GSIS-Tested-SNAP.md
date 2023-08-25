@@ -53,7 +53,7 @@ Update: Aug 12: Download links not working are being repaired!
 
 **Aug 2023**
 
-|**GSI NAME**|YAAP|EvolutionOS|Pixel Experience +|PixelOS|crDroid|LineageOS TD|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
+|**GSI NAME**|YAAP|EvolutionOS|Pixel Experience +|Pixel Experience +|crDroid|LineageOS TD|LineageOS Light|DerpFest|ProjectElixir|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**||Working|||Working|Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**||Working|X||Working|Working|X|Working|Working|Working|X|-|X|
@@ -65,7 +65,7 @@ Update: Aug 12: Download links not working are being repaired!
 |**PureBlack Theme**||Yes|Yes||Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|
 |**AOD**||Yes|Yes||Yes|X|X|Yes|Yes|Yes|-|-|-|
-|**Maintainer**|Ahnet|Ponces|Ponces|MisterZtr|Nazim|AndyYan|AndyYan|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
+|**Maintainer**|Ahnet|Ponces|MisterZtr|Ponces|Nazim|AndyYan|AndyYan|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|12.1|
 |**Release Day**|24th|22nd|21st|21st|19th|15th|13th|9th|6th|6th|2nd|1st|1st|
 |**Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230824/YAAP-UNOFFICIAL-20230824-arm64-bgN.img.xz)|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.08.23/evolution_arm64-ab-7.9.7-unofficial-20230823.img.xz)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.08.21-plus/PixelExperience_Plus_arm64-ab-13.0-20230821-UNOFFICIAL.img.xz)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230821-arm64_bN.img.xz/download)|[Link](https://github.com/naz664/crDroid_gsi/releases/download/v2023.08.19/crDroid-9.8-arm64_bgN-Unofficial.img.xz)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-td/lineage-20.0-20230815-UNOFFICIAL-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/andyyan-gsi/files/lineage-20-light/lineage-20.0-20230813-UNOFFICIAL-gsi_arm64_gN.img.xz/download)|[Link](https://github.com/KoysX/treble_DerpFest_GSI/releases/download/2023.08.10/DerpFest-13-Community-Tango-arm64_bvN-gsi-20230810-0823-Gapps.img.xz)|[Link](https://www.pling.com/p/1960767/)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230806/YAAP-UNOFFICIAL-20230806-arm64-bgN.img.xz)|X|X|X|
