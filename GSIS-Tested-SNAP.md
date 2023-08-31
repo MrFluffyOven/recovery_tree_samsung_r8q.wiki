@@ -58,10 +58,10 @@ Update: Aug 12: Download links not working are being repaired!
 |**Bluetooth**|||-|Working|Working|-|Working|Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**|||-|Working|X|-|Working|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**|||-|Working|Working|-|Working|Working|Cert Error|Working|Working|Working|X|X|X|
-|**TrebleMenu**|||Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|||-|Enforcing|X|-|X|X|X|Enforcing|Enforcing|X|X|X|X|
-|**Speakerphone**|||-|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|-|Working|
-|**Security**|||Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
+|**Speakerphone**|Working|Working|-|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|-|Working|
+|**Security**|Aug 2023|Aug 2023|Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|||-|Yes|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
 |**voLTE**|||X|X|X|X|X|X|X|X|X|X|X|X|X|
 |**AOD**|||-|Yes|Yes|-|Yes|X|X|Yes|Yes|Yes|-|-|-|
