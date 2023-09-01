@@ -60,7 +60,7 @@ Update: Aug 12: Download links not working are being repaired!
 |**Gapps**|Working|X|-|Working|Working|-|Working|Working|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|X|X|-|Enforcing|X|-|X|X|X|Enforcing|Enforcing|X|X|X|X|
-|**Speakerphone**|Working|Working|-|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|-|Working|
+|**Speakerphone**|Working|X|-|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|X|Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|Yes|X|-|Yes|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|
