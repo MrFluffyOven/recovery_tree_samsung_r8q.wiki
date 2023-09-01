@@ -48,24 +48,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 **Android GSIs**
 
 **Sep 2023**
-
-|**GSI NAME**|
-|:-:|
-|**Bluetooth**|
-|**Fingerprint**|
-|**Gapps**|
-|**TrebleMenu**|
-|**SELinux**|
-|**Speakerphone**|
-|**Security**|
-|**BlackTheme**|
-|**AOD**|
-|**Maintainer**|
-|**Android**|
-|**Release Day**|
-|**Download**|
-|**Vanilla Download**|
-|**MFO Test?**|
+_**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Snap)**_
 
 
 **Aug 2023**
