@@ -22,17 +22,14 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
-Update: July 17: Only Working GSIS Listed.
-
-Update: July 24: When stable Android 14 GSIs Start to release Android 12 will be removed from this Chart.
 
 Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps links.
 
 Update: July 30: TheAttila's Rising OS won't set up Google play on setup, skip this step, wait till the device is loaded, pull down the quick settings bar, if it's not working reboot your device and it should be working!.
 
-Update: Aug 3: Ahnet, and TheAttila have announced they currently will not be doing any more GSIs, and Linux4 Is not planning to update LeafOS until Android 14 is out, I will keep this chart updated, but releases may be slow this month. July GSIs with (*) will be tested in Aug if updated.
-
 Update: Aug 12: Download links not working are being repaired!
+
+Update: Sep 1: from now on I will only be adding android 13 and when released 14, I have also removed the voLTE section for sep, this is because it is not going to work and never has, so assume it won't work, GSI's from previous months with a star by their name will be tested this month
 
 |**Telegram Links**|	
 |:-:|
