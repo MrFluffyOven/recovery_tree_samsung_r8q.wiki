@@ -50,6 +50,26 @@ Update: Aug 12: Download links not working are being repaired!
 
 **Android GSIs**
 
+**Sep 2023**
+
+|**GSI NAME**|
+|:-:|
+|**Bluetooth**|
+|**Fingerprint**|
+|**Gapps**|
+|**TrebleMenu**|
+|**SELinux**|
+|**Speakerphone**|
+|**Security**|
+|**BlackTheme**|
+|**AOD**|
+|**Maintainer**|
+|**Android**|
+|**Release Day**|
+|**Download**|
+|**Vanilla Download**|
+|**MFO Test?**|
+
 
 **Aug 2023**
 
