@@ -40,7 +40,7 @@ Update: Aug 12: Download links not working are being repaired!
 |[LeaOS](https://t.me/leaos_group)|
 |[Spark/Arrow/Ancient/crDroid](https://t.me/naz_dev)|
 |[TheAttila GSIs](https://t.me/the_gsis)|
-|[PixelExperiencePlus/EvolutionX](https://t.me/pixelexperiencegsi)|
+|[PixelExperiencePlus/EvolutionX](https://t.me/poncesgsi)|
 |[YAAP](https://t.me/ahnetgsi)|
 |[BiancaProject](https://t.me/shirayuki_plygrnd)|
 |[LeafOS](https://t.me/leaf's)|
