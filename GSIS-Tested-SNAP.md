@@ -47,13 +47,13 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |[ProjectElixir](https://t.me/universalgsi)|
 
 
-**Android GSIs**
+## **Android GSIs**
 
-**Sep 2023**
-_**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Snap)**_
+## **Sep 2023**
+**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Snap)**_
 
 
-**Aug 2023**
+## **Aug 2023**
 
 |**GSI NAME**|ArrowOS|Project Blaze|YAAP(*)|EvolutionOS|PixelOS|Pixel Experience +(*)|crDroid|LineageOS TD(*)|LineageOS Light|DerpFest(*)|ProjectElixir(*)|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -76,7 +76,7 @@ _**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Sn
 
 
 
-**July 2023**
+## **July 2023**
 
 |**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|crDroid(*)|EvolutionX(*)|MikuUI|LeafOS|LeOS20|Pixel Experience Plus|A14 B4|PixelOS(*)|LeaOS(LOS20)|AOSP|ArrowOS(*)|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -96,7 +96,7 @@ _**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Sn
 |**Download**|[Link](https://sourceforge.net/projects/thegsis/files/risingOS/risingOS-v1.2.5-Camelot-arm64_bgN-core-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/28072023/PixelExtended-5.9-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/ProjectBlaze/ProjectBlaze-v2.8-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/HavocOS/Havoc-OS-v6.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/naz664/crDroid_gsi/releases/download/v2023.07.23/crDroid-9.7-arm64_bgN-Unofficial.img.xz)|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.07.18/evolution_arm64-ab-7.9.5-unofficial-20230718.img.xz)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.18.0/MikuUI-TDA-0.18.0-arm64-ab-gapps-20230717-UNOFFICIAL.zip)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/20230717_0353/)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.07.13-plus/PixelExperience_Plus_arm64-ab-13.0-20230713-UNOFFICIAL.img.xz)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/misterztr-gsi/files/PixelOS/Android%2013/PixelOS-13.0-20230710-arm64_bgN.img.xz/download)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|[Link](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20230706/system-td-arm64-ab-vanilla.img.xz)|[Link](https://github.com/naz664/ArrowOS_gsi/releases)|**Download**|
 
 
-**Other**
+## **Other**
 |**GSI NAME**|BiancaProject|LeaOS:AOSP|AncientOS|SparkOS|		
 |:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|X|Working|Working|Working|
@@ -120,10 +120,10 @@ _**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Sn
 <summary>Discontinued GSIs</summary>
 <br>
 
-**Android 12 & 13 (Discontinued)**
+## **Android 12 & 13 (Discontinued)**
 
 
-**Jan - June 2023**
+## **Jan - June 2023**
 |**GSI NAME**|BananaDroid|PixelOS|Xtended|Derpfest|LMODroid|VoltageOS|ProjectBlaze|FluidOS|RiceDroid|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|-|Working|X|-|-|Working|Working|Working|
