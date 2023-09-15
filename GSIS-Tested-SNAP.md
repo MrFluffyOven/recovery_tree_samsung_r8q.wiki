@@ -1,5 +1,7 @@
 **Testers are Welcome to Edit Their GSI testing Results in.**
 
+# View the new webpage linked at September to view the latest GSI tests
+
 If your screen is suspiciously dim, setup your phone, wait for the PHH menu to appear and turn any misc setting on and back off, then turn your brightness on full
 
 **Main Treble Settings required:**
