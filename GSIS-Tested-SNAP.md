@@ -49,8 +49,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 ## **Android GSIs**
 
-## **Sep 2023**
-**[New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Snap)**_
+## **Sep 2023: [New Dedicated Wiki](https://github.com/MrFluffyOven/r8q/wiki/GSI'S-Tested-Snap)**
 
 
 ## **Aug 2023**
